@@ -4,8 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Léo Robin – Portfolio BUT GEII</title>
+<meta name="description" content="Portfolio de Léo Robin, étudiant en BUT GEII à Montpellier, en alternance chez Cap Générateur : parcours, école, entreprise et projets.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* Couleurs Cap Générateur : violet (logo et groupes) + orange (bandeau « groupes électrogènes ») */
 :root{--v9:#170A3A;--v8:#24125A;--v7:#36207A;--v6:#5B33B6;--v1:#EFEAFB;--or:#F19914;--or-d:#C97800;--or-1:#FFF4E2;--bg:#F6F4FB;--card:#fff;--ink:#1A1433;--mute:#635C7E;--line:#E5E0F0;--sh:0 1px 2px rgba(26,20,51,.04),0 10px 30px -16px rgba(26,20,51,.18)}
@@ -19,31 +20,30 @@ body.notes .todo{display:block}
 .tw{display:none}body.notes .tw{display:block}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
-<link rel="stylesheet" href="js/anatomie/anatomie.css">
 </head>
-<body>
+<body data-t="moi">
+<a class="skip" href="#contenu">Aller au contenu</a>
 
 <!-- ========== MENU LATÉRAL ========== -->
 <style>
 .layout{display:grid;grid-template-columns:272px 1fr;min-height:100vh}
 aside{position:sticky;top:0;height:100vh;overflow-y:auto;background:linear-gradient(175deg,var(--v8),var(--v9));color:#fff;padding:28px 20px;display:flex;flex-direction:column}
 .me{text-align:center}
-.me img{width:104px;height:104px;border-radius:50%;object-fit:cover;object-position:50% 22%;margin:0 auto 12px;border:3px solid rgba(255,255,255,.9);box-shadow:0 0 0 5px rgba(241,153,20,.55)}
-.me h1{font-size:21px}.me p{margin:4px 0 0;font-size:13px;color:#C9BFEA}
+.me img{width:104px;height:104px;border-radius:50%;object-fit:cover;object-position:50% 22%;margin:0 auto 12px;border:3px solid rgba(255,255,255,.9);box-shadow:0 0 0 5px color-mix(in srgb,var(--or) 55%,transparent)}
+.me h1{font-size:21px}.me p{margin:4px 0 0;font-size:13px;color:var(--st)}
 nav{margin:26px 0 18px;display:grid;gap:4px}
-nav a{display:flex;align-items:center;gap:12px;padding:11px 14px;border-radius:11px;color:#D8D0F2;text-decoration:none;font:600 15px "Space Grotesk";transition:background .2s,color .2s}
+nav a{display:flex;align-items:center;gap:12px;padding:11px 14px;border-radius:11px;color:var(--st);text-decoration:none;font:600 15px "Space Grotesk";transition:background .2s,color .2s}
 nav a svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.8;flex:none}
 nav a:hover{background:rgba(255,255,255,.08);color:#fff}
 nav a.on{background:#fff;color:var(--v8)}nav a.on svg{stroke:var(--or)}
-.brief{font-size:13.5px;color:#D8D0F2;display:grid;gap:8px;padding:16px 4px;border-top:1px solid rgba(255,255,255,.12)}
+.brief{font-size:13.5px;color:var(--st);display:grid;gap:8px;padding:16px 4px;border-top:1px solid rgba(255,255,255,.12)}
 .brief div{display:flex;gap:10px;align-items:flex-start}
 .brief svg{width:16px;height:16px;stroke:var(--or);fill:none;stroke-width:1.8;flex:none;margin-top:3px}
 .soc{display:flex;gap:8px;margin-top:auto;padding-top:16px}
 .soc a,.soc button{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;padding:10px;border-radius:10px;font:600 13.5px "Space Grotesk";text-decoration:none;cursor:pointer;border:1px solid rgba(255,255,255,.2);background:transparent;color:#fff}
-.soc .p{background:var(--or);border-color:var(--or);color:#2a1600}
+.soc .p{background:var(--or);border-color:var(--or);color:var(--oi)}
 .soc a:hover,.soc button:hover{filter:brightness(1.12)}
-.ntog{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:12px;color:#B3A8D6;cursor:pointer;user-select:none}
+.ntog{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:12px;color:var(--st);cursor:pointer;user-select:none}
 .ntog input{accent-color:var(--or)}
 main{padding:36px clamp(18px,4vw,56px) 70px;max-width:1180px;width:100%}
 @media(max-width:940px){.layout{grid-template-columns:1fr}aside{position:relative;height:auto}nav{grid-template-columns:1fr 1fr}.soc{margin-top:8px}}
@@ -66,7 +66,7 @@ main{padding:36px clamp(18px,4vw,56px) 70px;max-width:1180px;width:100%}
  <label class="ntog"><input type="checkbox" id="notes"> Afficher les éléments à compléter</label>
 </aside>
 
-<main>
+<main id="contenu" tabindex="-1" style="outline:0">
 <style>
 .panel{display:none}.panel.on{display:block;animation:in .5s cubic-bezier(.2,.8,.2,1)}
 @keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
@@ -77,15 +77,15 @@ section.blk{margin-top:64px}
 .sub{color:var(--mute);margin:0 0 22px;max-width:720px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:var(--sh)}
 .lift{transition:transform .25s,box-shadow .25s,border-color .25s}
-.lift:hover{transform:translateY(-4px);box-shadow:0 2px 4px rgba(26,20,51,.04),0 22px 44px -20px rgba(54,32,122,.35);border-color:#D4C8F1}
+.lift:hover{transform:translateY(-4px);box-shadow:0 2px 4px rgba(26,20,51,.04),0 22px 44px -20px rgba(54,32,122,.35);border-color:var(--l2)}
 .g3{display:grid;gap:16px;grid-template-columns:repeat(3,1fr)}.g4{display:grid;gap:16px;grid-template-columns:repeat(4,1fr)}
 @media(max-width:1000px){.g3,.g4{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.g3,.g4{grid-template-columns:1fr}}
-.btn{display:inline-flex;align-items:center;gap:8px;font:600 15px "Space Grotesk";padding:12px 20px;border-radius:12px;text-decoration:none;cursor:pointer;border:1px solid var(--or);background:var(--or);color:#2a1600;transition:transform .2s,box-shadow .2s}
+.btn{display:inline-flex;align-items:center;gap:8px;font:600 15px "Space Grotesk";padding:12px 20px;border-radius:12px;text-decoration:none;cursor:pointer;border:1px solid var(--or);background:var(--or);color:var(--oi);transition:transform .2s,box-shadow .2s}
 .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px var(--or)}
 .btn.w{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.35);color:#fff}
 .btn.l{background:#fff;border-color:var(--line);color:var(--ink)}
 .tag{display:inline-block;font:600 12px "Space Grotesk";padding:3px 10px;border-radius:20px;background:var(--v1);color:var(--v7);margin:0 6px 6px 0}
-.tag.o{background:var(--or-1);color:#9A5A04}
+.tag.o{background:var(--or-1);color:var(--or-d)}
 .ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--v1)}
 .ic svg{width:24px;height:24px;stroke:var(--v6);fill:none;stroke-width:1.8}
 .cred{font-size:12.5px;color:var(--mute);margin-top:10px}
@@ -98,12 +98,12 @@ section.blk{margin-top:64px}
 
 <!-- ========== 01 · À PROPOS ========== -->
 <style>
-.hero{position:relative;border-radius:24px;overflow:hidden;background:radial-gradient(700px 400px at 90% 0%,rgba(241,153,20,.22),transparent 60%),linear-gradient(135deg,var(--v7),var(--v9));color:#fff;padding:clamp(28px,4vw,52px);display:grid;grid-template-columns:1.3fr .7fr;gap:32px;align-items:center}
+.hero{position:relative;border-radius:24px;overflow:hidden;background:radial-gradient(700px 400px at 90% 0%,color-mix(in srgb,var(--or) 22%,transparent),transparent 60%),linear-gradient(135deg,var(--v7),var(--v9));color:#fff;padding:clamp(28px,4vw,52px);display:grid;grid-template-columns:1.3fr .7fr;gap:32px;align-items:center}
 @media(max-width:980px){.hero{grid-template-columns:1fr}}
 .hero .kick{color:var(--or)}
 .hero h2{font-size:clamp(40px,5.4vw,72px);line-height:1;margin:10px 0 14px}
 .hero h2 span{color:var(--or)}
-.hero p{color:#E2DBF6;font-size:17px;max-width:600px;margin:0}
+.hero p{color:var(--st);font-size:17px;max-width:600px;margin:0}
 .typer{font:500 18px "Space Grotesk";color:#fff;margin:0 0 14px;min-height:26px}
 .typer b{font-weight:600;color:var(--or);border-right:2px solid var(--or);padding-right:2px;animation:caret 1s steps(1) infinite}
 @keyframes caret{50%{border-color:transparent}}
@@ -117,12 +117,12 @@ section.blk{margin-top:64px}
 @keyframes float{50%{transform:translateY(-8px)}}
 .feat h4{font-size:19px;margin:14px 0 6px}.feat p{margin:0;color:var(--mute);font-size:15px}
 .tl{position:relative;display:flex;justify-content:space-between;gap:6px;padding:10px 0 4px;overflow-x:auto}
-.tl::before{content:"";position:absolute;left:30px;right:30px;top:38px;height:3px;border-radius:3px;background:linear-gradient(90deg,#D4C8F1,var(--v6),var(--or))}
+.tl::before{content:"";position:absolute;left:30px;right:30px;top:38px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--l2),var(--v6),var(--or))}
 .tp{position:relative;flex:1;min-width:104px;text-align:center;cursor:pointer;background:none;border:0;font:inherit;color:inherit;padding:0 4px}
-.tp .dot{width:56px;height:56px;margin:0 auto 10px;border-radius:50%;background:#fff;border:3px solid #D4C8F1;display:grid;place-items:center;font:700 13px "Space Grotesk";color:var(--v7);position:relative;z-index:1;transition:.25s}
+.tp .dot{width:56px;height:56px;margin:0 auto 10px;border-radius:50%;background:#fff;border:3px solid var(--l2);display:grid;place-items:center;font:700 13px "Space Grotesk";color:var(--v7);position:relative;z-index:1;transition:.25s}
 .tp:hover .dot{border-color:var(--v6);transform:scale(1.06)}
 .tp.on .dot{background:var(--v7);border-color:var(--v7);color:#fff;box-shadow:0 0 0 6px var(--v1)}
-.tp.now .dot{border-color:var(--or)}.tp.now.on .dot{background:var(--or);border-color:var(--or);color:#2a1600;box-shadow:0 0 0 6px var(--or-1)}
+.tp.now .dot{border-color:var(--or)}.tp.now.on .dot{background:var(--or);border-color:var(--or);color:var(--oi);box-shadow:0 0 0 6px var(--or-1)}
 .tp b{display:block;font:600 14px "Space Grotesk"}.tp small{color:var(--mute);font-size:12.5px}
 #tldet{margin-top:18px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start}
 #tldet .ic{width:56px;height:56px}
@@ -154,8 +154,8 @@ section.blk{margin-top:64px}
 .pc .more{font:600 13px "Space Grotesk";color:var(--v6);margin-top:12px}
 .mini{display:flex;flex-wrap:wrap;gap:10px}
 .mini span{background:#fff;border:1px solid var(--line);border-radius:30px;padding:8px 16px;font-size:14.5px}
-.cta{margin-top:64px;border-radius:22px;padding:34px;background:linear-gradient(135deg,var(--or),#F5B04A);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-.cta h3{font-size:26px;color:#2a1600}.cta p{margin:4px 0 0;color:#4a2b00}
+.cta{margin-top:64px;border-radius:22px;padding:34px;background:linear-gradient(135deg,var(--or),color-mix(in srgb,var(--or) 82%,#fff));display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.cta h3{font-size:26px;color:var(--oi)}.cta p{margin:4px 0 0;color:var(--oi)}
 .cta .btn{background:var(--v8);border-color:var(--v8);color:#fff}
 </style>
 <section class="panel" id="p-moi">
@@ -163,9 +163,9 @@ section.blk{margin-top:64px}
   <div>
    <div class="kick">Portfolio · BUT GEII · alternance</div>
    <h2>Léo <span>Robin</span></h2>
-   <div class="typer">&gt; <b id="typer"></b></div>
+   <p class="typer" style="color:var(--or);font-weight:600;font-size:20px">Maintenance de groupes électrogènes</p>
    <p>Étudiant en 2ᵉ année de BUT Génie Électrique et Informatique Industrielle à l'IUT de Montpellier-Sète, en alternance chez Cap Générateur. Je fais la maintenance et le dépannage de groupes électrogènes, ceux qui prennent le relais quand le réseau électrique tombe.</p>
-   <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:24px"><a class="btn" href="#entreprise">Mon alternance →</a><button class="btn w" data-modal="cv">Mon CV</button></div>
+   <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:24px"><a class="btn" href="#entreprise">Mon alternance →</a><button class="btn w" data-modal="cv">Mon CV</button><a class="btn w" href="#entreprise" data-3d>Voir un groupe en 3D</a></div>
   </div>
   <div class="pic"><img src="img/leo.jpg" alt="Léo Robin"><div class="chip a"><b>BUT GEII · EME</b>IUT Montpellier-Sète</div><div class="chip b"><b>Alternant</b>Cap Générateur</div></div>
  </div>
@@ -196,8 +196,7 @@ section.blk{margin-top:64px}
 
  <section class="blk rv">
   <div class="kick">Projet professionnel</div><h3 class="ttl">Où je veux aller</h3>
-  <div class="quote"><p>Construire un parcours solide dans le secteur de l'énergie et de l'électronique, et développer une expertise technique et pratique dans un environnement industriel exigeant.</p></div>
-  <div class="todo"><b>À compléter :</b> pourquoi tu as choisi le GEII et l'alternance, et ce que tu vises après le BUT.</div>
+  <div class="quote"><p>Après le BUT, je vise une école d'ingénieurs en alternance. Je veux construire un parcours solide dans le secteur de l'énergie et de l'électronique, et développer une expertise technique et pratique dans un environnement industriel exigeant.</p><p class="pq">J'ai choisi le GEII et l'alternance parce que c'est, pour moi, la meilleure manière d'acquérir une expérience technique et professionnelle, dans un domaine qui m'intéresse et qui est en plein essor.</p></div>
  </section>
 
  <section class="blk rv">
@@ -264,7 +263,7 @@ section.blk{margin-top:64px}
 </style>
 <section class="panel" id="p-ecole">
  <div class="phead">
-  <div><div class="kick">École</div><h2>IUT de Montpellier-Sète · BUT GEII</h2><p>Le Bachelor Universitaire de Technologie Génie Électrique et Informatique Industrielle se prépare en 3 ans. Je le suis dans le parcours <b>Électricité et maîtrise de l'énergie (EME)</b>.</p></div>
+  <div><div class="kick">École</div><h2>IUT de Montpellier‑Sète · BUT GEII</h2><p>Le Bachelor Universitaire de Technologie Génie Électrique et Informatique Industrielle se prépare en 3 ans. Je le suis dans le parcours <b>Électricité et maîtrise de l'énergie (EME)</b>.</p></div>
   <div class="lg"><img src="img/logo-iut.png" alt="IUT de Montpellier-Sète"></div>
  </div>
  <div class="g4 kpi rv" style="margin-top:26px"><div><b>3 ans</b><span>de formation</span></div><div><b>180</b><span>crédits ECTS</span></div><div><b>3</b><span>parcours GEII : AII, EME et ESE</span></div><div><b>2 500</b><span>étudiants à l'IUT</span></div></div>
@@ -305,7 +304,7 @@ section.blk{margin-top:64px}
 .chero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(23,10,58,.92),rgba(23,10,58,.55) 55%,rgba(23,10,58,0))}
 .chero .in{position:relative;z-index:2;padding:clamp(24px,4vw,44px);max-width:620px}
 .chero .in img{height:44px;margin-bottom:14px}
-.chero h2{font-size:clamp(30px,3.8vw,46px);margin:8px 0 10px}.chero p{margin:0;color:#E2DBF6}
+.chero h2{font-size:clamp(30px,3.8vw,46px);margin:8px 0 10px}.chero p{margin:0;color:var(--st)}
 .chero .kick{color:var(--or)}
 .chero .cr{position:absolute;right:14px;bottom:10px;z-index:2;font-size:12px;color:#d9d1f0}
 .pole h4{font-size:18px;margin:12px 0 4px}.pole p{margin:0;color:var(--mute);font-size:14px}
@@ -314,7 +313,7 @@ section.blk{margin-top:64px}
 @media(max-width:860px){.mapg{grid-template-columns:1fr}}
 #map{width:100%}
 #map .fr{fill:var(--v1);stroke:var(--v6);stroke-width:1.4}
-#map .zone{fill:rgba(241,153,20,.2);stroke:var(--or);stroke-dasharray:4 3}
+#map .zone{fill:color-mix(in srgb,var(--or) 20%,transparent);stroke:var(--or);stroke-dasharray:4 3}
 .pin{cursor:pointer}.pin circle.c{fill:var(--v6);stroke:#fff;stroke-width:2}
 .pin circle.r{fill:none;stroke:var(--or);opacity:0}
 .pin.on circle.c{fill:var(--or)}.pin.on circle.r{opacity:1;animation:ring 1.8s infinite}
@@ -346,14 +345,14 @@ ol.sx{margin:8px 0 0;padding-left:20px}ol.sx li{margin:6px 0;font-size:15px}
 #lb .nv{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.15);color:#fff;font-size:26px;cursor:pointer}
 #lb .nv:hover{background:rgba(255,255,255,.3)}#lb .pv{left:20px}#lb .nx{right:20px}
 #lb{position:fixed;inset:0;z-index:90;background:rgba(15,8,35,.9);display:none;align-items:center;justify-content:center;padding:30px;cursor:zoom-out}
-#lb.on{display:flex}#lb .nv{display:none}#lb.cg .nv{display:block}#lb img{max-height:86vh;border-radius:12px}#lb p{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:#D8D0F2}
+#lb.on{display:flex}#lb .nv{display:none}#lb.cg .nv{display:block}#lb img{max-height:86vh;border-radius:12px}#lb p{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:var(--st)}
 .sim{display:grid;grid-template-columns:.8fr 1.2fr;gap:18px}
 @media(max-width:1000px){.sim{grid-template-columns:1fr}}
 .hud{background:linear-gradient(165deg,var(--v8),var(--v9));color:#fff;border-radius:18px;padding:20px}
 .gauges{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
 .g{text-align:center;background:rgba(255,255,255,.05);border-radius:10px;padding:6px 4px;border:1px solid rgba(255,255,255,.08)}
 .g svg{width:100%;max-width:118px}.g .v{font:700 20px/1 "Space Grotesk";margin-top:-8px}
-.g .u{font-size:11px;color:#B3A8D6}
+.g .u{font-size:11px;color:var(--st)}
 .g.al{border-color:#ff6b6b;box-shadow:0 0 14px rgba(255,107,107,.5)}
 .ctr{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 10px}
 .ctr button{font:600 13.5px "Space Grotesk";border-radius:9px;padding:9px 14px;cursor:pointer;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);color:#fff}
@@ -363,7 +362,7 @@ ol.sx{margin:8px 0 0;padding-left:20px}ol.sx li{margin:6px 0;font-size:15px}
 .state{font:600 12px "Space Grotesk";padding:5px 10px;border-radius:6px;background:rgba(255,255,255,.1)}
 .state.run{background:rgba(79,175,63,.3)}.state.al{background:rgba(214,59,59,.4);animation:blink 1s infinite}
 @keyframes blink{50%{opacity:.4}}
-.calc{font-size:13.5px;color:#C9BFEA;margin-top:12px;border-top:1px solid rgba(255,255,255,.1);padding-top:10px}.calc b{color:var(--or);font-weight:600}
+.calc{font-size:13.5px;color:var(--st);margin-top:12px;border-top:1px solid rgba(255,255,255,.1);padding-top:10px}.calc b{color:var(--or);font-weight:600}
 #diag{display:none;margin-top:14px;background:#fff;color:var(--ink);border-radius:12px;padding:16px}
 #diag.on{display:block;animation:in .4s}#diag h4{color:#C0392B;margin-bottom:6px}
 #diag .opts{display:grid;gap:8px;margin-top:10px}
@@ -384,7 +383,8 @@ ol.sx{margin:8px 0 0;padding-left:20px}ol.sx li{margin:6px 0;font-size:15px}
  <section class="blk rv">
   <div class="kick">L'entreprise</div><h3 class="ttl">Cap Générateur en bref</h3>
   <div class="card"><p style="margin:0">Cap Générateur a été fondée en 2007 par Philippe Got et Lionel Cadec, qui la dirige seul depuis 2021. Son métier tient en un seul produit, le <b>groupe électrogène</b>, avec des services à 360° : vente, installation, maintenance, SAV et pièces détachées. Son siège est à Cannes-La Bocca (06). Ses 4 agences lui permettent d'être réactive partout en France, et elle intervient aussi à l'international.</p></div>
-  <p class="cred">Source : livret d'accueil Cap Générateur 2026 · <a href="https://www.capgenerateur.com">capgenerateur.com</a></p>
+  <div class="links rv"><a class="btn l" href="https://www.capgenerateur.com" target="_blank" rel="noopener">Site de Cap Générateur ↗</a></div>
+  <p class="cred">Source : livret d'accueil Cap Générateur 2026.</p>
  </section>
 
  <section class="blk rv">
@@ -417,12 +417,12 @@ ol.sx{margin:8px 0 0;padding-left:20px}ol.sx li{margin:6px 0;font-size:15px}
   <div class="itabs" id="itabs"><button class="on" data-i="archet">Hôpital de l'Archet</button><button data-i="aero">Aéroport Nice Côte d'Azur</button><button data-i="mtu">CH de Cannes</button><button data-i="cogen">Cogénération</button></div>
   <div class="ipan on" id="i-archet">
    <div class="gal"><img src="img/archet-groupe-complet.jpg" alt="Groupe Caterpillar V16 de l'hôpital de l'Archet"><img src="img/archet-carter-ouvert.jpg" alt="Carter ouvert, trappes de visite déposées"><img src="img/archet-vilebrequin-bielle.jpg" alt="Vilebrequin et bielles vus par une trappe de visite"><img src="img/cat/archet-culbuteurs-1.jpg" alt="Culbuteurs, couvre-culasse déposé"></div>
-   <div class="card"><span class="tag">Maintenance préventive</span><h4 style="font-size:21px">Révision triennale Caterpillar</h4><div class="nums"><div><b>3</b><span>groupes</span></div><div><b>1,5 MW</b><span>chacun</span></div><div><b>4,5 MW</b><span>au total</span></div></div><p style="margin:0;font-size:15px">Tous les trois ans, on ouvre le moteur pour contrôler ses organes internes (vilebrequin, bielles, culasses, jeu aux soupapes) avant qu'une panne n'arrive. L'hôpital doit rester alimenté si le réseau tombe.</p><div class="todo"><b>À compléter :</b> les étapes que tu as faites, la durée et les mesures relevées.</div></div>
+   <div class="card"><span class="tag">Maintenance préventive</span><h4 style="font-size:21px">Révision triennale Caterpillar</h4><div class="nums"><div><b>3</b><span>groupes</span></div><div><b>1,5 MW</b><span>chacun</span></div><div><b>4,5 MW</b><span>au total</span></div></div><p style="margin:0;font-size:15px">Tous les trois ans, on ouvre le moteur pour contrôler ses organes internes (vilebrequin, bielles, culasses, jeu aux soupapes) avant qu'une panne n'arrive. L'hôpital doit rester alimenté si le réseau tombe. Le chantier a duré une semaine, en octobre 2026.</p><div class="todo"><b>À compléter :</b> les étapes que tu as faites, la durée et les mesures relevées.</div></div>
   </div>
   <div class="ipan" id="i-aero">
    <div class="gal"><img src="img/cat/aero-c175-salle.jpg" alt="Salle des groupes de l'aéroport"><img src="img/aero-pont-diodes-1.jpg" alt="Pont de diodes tournantes de l'excitatrice"><img src="img/cat/aero-alternateur-reperes.jpg" alt="Rotor de l'alternateur, repères de montage"><img src="img/aero-excitatrice-poster.jpg" alt="Excitatrice de l'alternateur"></div>
    <div class="card"><span class="tag">Triennale puis diagnostic</span><h4 style="font-size:21px">Incident de couplage</h4><div class="nums"><div><b>4</b><span>groupes</span></div><div><b>2 × 2,5 MW</b><span>+ 2 × 1,5 MW</span></div><div><b>8 MW</b><span>au total</span></div></div>
-    <ol class="steps"><li><span>Une semaine après la triennale, un groupe ne se synchronisait plus pendant des essais de vibrations.</span></li><li><span>Le disjoncteur de la cellule avait été fermé de force alors que le groupe était à l'arrêt.</span></li><li><span>L'appel de courant a détruit la varistance et 2 des 6 diodes tournantes.</span></li><li><span>Remplacement des composants, puis contrôle avant la remise en service.</span></li></ol><div class="todo"><b>À faire valider</b> par ton maître d'apprentissage.</div></div>
+    <ol class="steps"><li><span>Une semaine après la triennale, un groupe ne se synchronisait plus pendant des essais de vibrations. Au démarrage à vide, il ne donnait aucune tension.</span></li><li><span>Nous avons d'abord soupçonné le régulateur de tension (AVR) et nous l'avons contrôlé.</span></li><li><span>Nous avons cherché la tension de plus en plus près de l'alternateur, jusqu'à mesurer directement sur ses barres.</span></li><li><span>En l'ouvrant, nous avons trouvé le pont de diodes détruit : la varistance et 2 des 6 diodes tournantes.</span></li><li><span>La cause : le disjoncteur de la cellule avait été fermé de force alors que le groupe était à l'arrêt.</span></li><li><span>Remplacement des composants, puis contrôle avant la remise en service.</span></li></ol><div class="todo"><b>À faire valider</b> par ton maître d'apprentissage.</div></div>
   </div>
   <div class="ipan" id="i-mtu">
    <div class="gal"><img src="img/cat/cannes-salle.jpg" alt="Salle des groupes MTU du CH de Cannes"><img src="img/cat/cannes-groupe2-face.jpg" alt="Groupe 2"><img src="img/cat/cannes-pupitre-couplage.jpg" alt="Pupitre de couplage GE 1 à 4"><img src="img/cat/cannes-plan.jpg" alt="Plan de l'installation"></div>
@@ -430,46 +430,33 @@ ol.sx{margin:8px 0 0;padding-left:20px}ol.sx li{margin:6px 0;font-size:15px}
   </div>
   <div class="ipan" id="i-cogen">
    <div class="gal"><img src="img/cat/cogen-module.jpg" alt="Module de cogénération"><img src="img/cat/cogen-moteur-gaz.jpg" alt="Moteur à gaz"><img src="img/cat/cogen-alarme-souscharge.jpg" alt="Alarme affichée sur l'automate"><img src="img/cat/cogen-sonde-lambda.jpg" alt="Sonde lambda sur l'échappement"></div>
-   <div class="card"><span class="tag">Maintenance corrective</span><h4 style="font-size:21px">Sonde lambda hors service</h4><p style="margin:8px 0 0;font-size:15px">Dépannage d'un module de cogénération à moteur à gaz : l'automate affichait des alarmes liées à la régulation du mélange.</p>
-    <ol class="steps"><li><span>Lecture du journal des alarmes sur l'automate.</span></li><li><span>Test de continuité des fils : <b>OK</b>.</span></li><li><span>Identification des fils de chauffage et des fils de la sonde en mesurant la résistance entre les paires.</span></li><li><span>Suivi du câblage jusqu'à l'armoire électrique du groupe.</span></li><li><span>Moteur en marche, tension mesurée <b>supérieure à 1 V</b> : la sonde lambda est hors service.</span></li></ol><div class="todo"><b>À compléter :</b> la date, le remplacement de la sonde et le contrôle après réparation.</div></div>
+   <div class="card"><span class="tag">Maintenance corrective</span><h4 style="font-size:21px">Alarmes sur un moteur à gaz</h4><p style="margin:8px 0 0;font-size:15px">Dépannage d'un module de cogénération à moteur à gaz : l'automate affichait des alarmes liées à la régulation du mélange.</p>
+    <ol class="steps"><li><span>Lecture du journal des alarmes sur l'automate.</span></li><li><span>Test de continuité des fils : <b>OK</b>.</span></li><li><span>Identification des fils de chauffage et des fils de la sonde en mesurant la résistance entre les paires.</span></li><li><span>Suivi du câblage jusqu'à l'armoire électrique du groupe.</span></li><li><span>Moteur en marche, tension mesurée <b>supérieure à 1 V</b> : nous avons soupçonné la sonde lambda.</span></li><li><span>La vraie cause était ailleurs : l'<b>électrovanne d'arrivée de gaz</b>. La nature du gaz avait aussi changé, il fallait donc reparamétrer l'automate, ce que notre équipe ne fait pas.</span></li></ol><div class="todo"><b>À compléter :</b> la date et la remise en état de l'électrovanne.</div></div>
   </div>
  </section>
 
  <section class="blk rv" id="catalogue">
   <div class="kick">Galerie</div><h3 class="ttl">Mes photos de terrain</h3>
-  <p class="sub">Photos prises pendant mes interventions. Filtre par site et clique sur une photo pour l'agrandir.</p>
+  <p class="sub">Mes photos d'intervention, rangées par site puis par thème. Clique sur une photo pour l'agrandir.</p>
   <div class="fil" id="cfil"></div>
   <div class="cat" id="cat"></div>
-  <div style="text-align:center;margin-top:8px"><button class="btn l" id="cmore"></button></div>
  </section>
 
  <section class="blk rv" id="comp-ent">
   <div class="kick">Compétence BUT · Maintenir</div><h3 class="ttl">Ce que l'alternance me fait développer</h3>
-  <p class="sub">Niveau BUT 2 : intervenir sur un système pour effectuer une opération de maintenance. Voici, pour chaque apprentissage critique, la situation vécue chez Cap Générateur et sa preuve.</p>
+  <p class="sub">Compétence Maintenir, niveau BUT 2 : intervenir sur un système pour effectuer une opération de maintenance. Voici, pour chaque apprentissage critique, la situation vécue chez Cap Générateur et sa preuve.</p>
   <div id="acent"></div>
  </section>
 
- <section class="an-sec" aria-label="Anatomie d'un groupe électrogène"><div class="an" id="anatomie"></div></section>
-
- <section class="blk rv" id="simulateur">
-  <div class="kick">Démo interactive</div><h3 class="ttl">Démarre un groupe électrogène</h3>
-  <div class="sim">
-   <div class="card">
-    <h4 style="font-size:19px">Mode d'emploi</h4>
-    <ol class="steps"><li><span>Clique sur <b>Démarrer</b> : le moteur monte à 1 500 tr/min.</span></li><li><span>À 50 Hz, <b>ferme le disjoncteur</b> pour alimenter l'installation.</span></li><li><span>Augmente la <b>charge</b> : la fréquence baisse un instant, puis le régulateur la ramène à 50 Hz.</span></li><li><span>Clique sur <b>Panne</b> et trouve la cause racine.</span></li></ol>
-    <p style="margin:14px 0 0;font-size:14.5px;color:var(--mute)">La fréquence dépend de la vitesse : <b style="color:var(--ink)">f = p · n / 60</b>. Avec 2 paires de pôles à 1 500 tr/min, f = 2 × 1 500 / 60 = <b style="color:var(--or-d)">50 Hz</b>.</p>
-   </div>
-   <div class="hud">
-    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><b style="font:600 15px 'Space Grotesk'">Groupe simulé · 1 500 kW · 400 V</b><span class="state" id="st">Arrêt</span></div>
-    <div class="gauges" id="gauges"></div>
-    <div class="ctr"><button class="go" id="bStart">▶ Démarrer</button><button id="bBrk" disabled>Fermer le disjoncteur</button><button class="sp" id="bStop" disabled>■ Arrêt</button><button class="fl" id="bFlt" disabled>⚠ Panne</button></div>
-    <div class="load"><span>Charge</span><input type="range" id="load" min="0" max="100" step="5" value="0" disabled aria-label="Charge en %"><b id="loadv" style="width:46px;text-align:right">0 %</b></div>
-    <div class="calc" id="calc">Démarre le groupe pour voir les calculs.</div>
-    <div id="diag"></div>
-    <p style="font-size:12px;color:#9C91C4;margin:10px 0 0">Simulation pédagogique : valeurs indicatives, pannes simplifiées.</p>
-   </div>
+ <div class="d3h rv"><h3 class="ttl">Le groupe électrogène en 3D</h3><p class="sub">Fais défiler pour l'ouvrir pièce par pièce, et voir ce que je contrôle sur chacune.</p></div>
+ <section class="g3d" id="vue3d" aria-label="Vue éclatée d'un groupe électrogène en 3D">
+  <div class="g3d-s">
+   <div class="g3d-v"><canvas id="c3d" role="img" aria-label="Modèle 3D simplifié d'un groupe électrogène qui se démonte pièce par pièce"></canvas><p class="g3d-h">Fais défiler, ou glisse pour tourner</p></div>
+   <div class="g3d-t"><h3>Un groupe électrogène, pièce par pièce</h3><div class="g3d-d" id="d3d" aria-live="polite"></div></div>
+   <div class="g3d-pas" id="p3d" role="group" aria-label="Pièces du groupe"></div>
   </div>
  </section>
+
  <div class="next"><a href="#projets"><span><small>Page suivante</small><b>Projets</b></span><span class="ar">→</span></a></div>
 </section>
 <div id="lb"><img alt=""><p></p></div>
@@ -484,9 +471,10 @@ ol.sx{margin:8px 0 0;padding-left:20px}ol.sx li{margin:6px 0;font-size:15px}
 </style>
 <section class="panel" id="p-projets">
  <div class="kick">Projets</div><h2 style="font-size:clamp(32px,4vw,48px);margin:8px 0 10px">Mes réalisations</h2>
- <p class="sub">Projets menés à l'IUT et en entreprise. Clique sur un projet pour ouvrir sa fiche.</p>
- <div class="fil" id="fil"><button class="on" data-f="all">Tous</button><button data-f="iut">IUT</button><button data-f="ent">Entreprise</button></div>
- <div class="pg" id="pg"></div>
+ <p class="sub">Choisis où : en entreprise ou à l'IUT.</p>
+ <div class="choix" id="fil"><button data-f="ent" aria-expanded="false" aria-controls="pg"><img src="img/archet-groupe-complet.jpg" alt=""><span><b>En entreprise</b><small></small></span></button><button data-f="iut" aria-expanded="false" aria-controls="pg"><img src="img/projets/veilleuse-carte.jpg" alt=""><span><b>À l'IUT</b><small></small></span></button></div>
+ <h3 class="ttl" id="pgt" hidden></h3>
+ <div class="pg" id="pg" hidden></div>
  <div class="next"><a href="#moi"><span><small>Retour</small><b>À propos de moi</b></span><span class="ar">↺</span></a></div>
 </section>
 </main>
@@ -570,13 +558,9 @@ const svg=k=>`<svg viewBox="0 0 24 24">${IC[k]}</svg>`;
 /* onglets + apparition */
 const TABS=['moi','ecole','entreprise','projets'];
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');count(e.target);io.unobserve(e.target)}}),{threshold:.1});
-function show(){let h=location.hash.slice(1);if(!TABS.includes(h))h='moi';$$('.panel').forEach(p=>p.classList.toggle('on',p.id==='p-'+h));$$('#nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+h));scrollTo({top:0});$$('#p-'+h+' .rv').forEach(el=>RM?el.classList.add('vis'):io.observe(el))}
-let sw=0;function go(){const p=$('.panel.on');if(RM||!p){show();return}const n=++sw;p.classList.add('out');setTimeout(()=>{if(n!==sw)return;show();p.classList.remove('out')},190)}addEventListener('hashchange',go);
+function show(){let h=location.hash.slice(1);if(h==='contenu')return;if(!TABS.includes(h))h='moi';document.body.dataset.t=h;$$('.panel').forEach(p=>p.classList.toggle('on',p.id==='p-'+h));$$('#nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+h));scrollTo({top:0});$$('#p-'+h+' .rv').forEach(el=>RM?el.classList.add('vis'):io.observe(el))}
+addEventListener('hashchange',show);
 function count(root){root.querySelectorAll('[data-count]:not(.done)').forEach(el=>{el.classList.add('done');if(RM)return;const to=+el.dataset.count,yr=el.dataset.yr,from=yr?1990:0;let t0;const f=ts=>{t0??=ts;const k=Math.min(1,(ts-t0)/1200),e=1-Math.pow(1-k,3);el.textContent=Math.round(from+(to-from)*e);if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)})}
-
-/* texte animé */
-(()=>{const W=['Maintenance de groupes électrogènes','Diagnostic et dépannage','Électricité et maîtrise de l\'énergie','Câblage électrique'];let i=0,j=0,del=false;const el=$('#typer');if(RM){el.textContent=W[0];return}
- const t=()=>{const w=W[i];el.textContent=w.slice(0,j);if(!del&&j<w.length){j++;setTimeout(t,50)}else if(!del){del=true;setTimeout(t,1800)}else if(j>0){j--;setTimeout(t,22)}else{del=false;i=(i+1)%W.length;setTimeout(t,300)}};t()})();
 
 /* parcours */
 const TL=[
@@ -616,15 +600,15 @@ const VB=[
  {n:'Maintenir',c:'#F19914',s:'un système en condition opérationnelle',me:1,lv:[['BUT 2 · intervenir sur un système',['AC23.01 Exécuter l\'entretien et le contrôle d\'un système en respectant une procédure','AC23.02 Exécuter une opération de maintenance (corrective, préventive, améliorative)','AC23.03 Diagnostiquer un dysfonctionnement dans un système','AC23.04 Identifier la cause racine du dysfonctionnement']],['BUT 3 · stratégie de maintenance',['Proposer une solution de maintenance','Évaluer les coûts d\'indisponibilité et de maintenance d\'un système','Produire une procédure de maintenance','Apporter un appui technique aux différents acteurs']]]},
  {n:'Installer',c:'#4F8F3F',s:'un système de production ou de gestion d\'énergie',lv:[['BUT 2 · installation et mise en service',['AC24.01EME Appliquer la procédure d\'installation d\'un système','AC24.02EME Exécuter la mise en service d\'un système en respectant la procédure']],['BUT 3 · piloter l\'installation',['AC34.01EME Planifier l\'installation et la mise en service','AC34.02EME Produire une procédure d\'installation et de mise en service','AC34.03EME Produire le dossier de conformité']]]}];
 const ACS=[
- ['AC23.01','Exécuter l\'entretien et le contrôle d\'un système en respectant une procédure','Visites de maintenance chez les clients : batteries, chargeur, automate, filtres, niveaux, puis démarrage avec relevés, en suivant la gamme de maintenance.',null,'Une photo d\'une visite, un extrait de compte-rendu Studeo et un tableau de relevés (tension en V, fréquence en Hz, pression d\'huile en bar, température en °C).'],
- ['AC23.02','Exécuter une opération de maintenance (corrective, préventive, améliorative)','Révisions triennales Caterpillar, de la maintenance préventive : hôpital de l\'Archet (3 × 1,5 MW) et aéroport de Nice (2 × 2,5 MW + 2 × 1,5 MW).','img/archet-carter-ouvert.jpg','Les étapes de la gamme et tes mesures (jeu aux soupapes en mm, couples de serrage en N·m).'],
- ['AC23.03','Diagnostiquer un dysfonctionnement dans un système','Aéroport de Nice : un groupe ne se synchronisait plus pendant les essais. Cogénération : après le test de continuité, l\'identification des fils par mesure de résistance et le suivi jusqu\'à l\'armoire, une tension supérieure à 1 V moteur en marche a montré que la sonde lambda était hors service.','img/aero-pont-diodes-1.jpg','Tes mesures de diagnostic (test des diodes, varistance).'],
- ['AC23.04','Identifier la cause racine du dysfonctionnement','Aéroport : la cause racine n\'est pas la diode, mais la fermeture forcée du disjoncteur alors que le groupe était à l\'arrêt.','img/aero-pont-diodes-2.jpg','La méthode utilisée (5 pourquoi, arbre des causes) et ta recommandation.']];
+ ['AC23.01','Exécuter l\'entretien et le contrôle d\'un système en respectant une procédure','Visites de maintenance chez les clients : batteries, chargeur, automate, filtres, niveaux, puis démarrage. À chaque visite, on relève la tension, la fréquence, la puissance, le courant, la pression d\'huile et les températures d\'eau et d\'huile, en suivant la gamme de maintenance.',null,'Une photo d\'une visite, un extrait de compte-rendu Studeo et un tableau de relevés (tension en V, fréquence en Hz, pression d\'huile en bar, température en °C).',[['Ce que je fais','Vidange, filtres, niveaux, batteries, chargeur, démarrage à vide, relevés et compte-rendu : je réalise ces opérations moi-même.'],['Avec mon tuteur','Il me laisse faire. Il répond à mes questions et vérifie quand j\'ai un doute.']]],
+ ['AC23.02','Exécuter une opération de maintenance (corrective, préventive, améliorative)','Révisions triennales Caterpillar, de la maintenance préventive : une semaine à l\'hôpital de l\'Archet en octobre 2026 (3 × 1,5 MW) et une semaine à l\'aéroport de Nice en novembre 2026 (2 × 2,5 MW + 2 × 1,5 MW). En correctif : changement de joints de culasse à l\'aéroport, et remplacement à l\'Archet de 2 contrôleurs de niveau Murphy sur la cuve de glycol, qui ne fonctionnaient plus.','img/archet-carter-ouvert.jpg','Les étapes de la gamme et tes mesures (jeu aux soupapes en mm, couples de serrage en N·m).',[['Ce que je fais','Je change des joints de culasse et des contrôleurs de niveau.'],['Avec mon tuteur','L\'ouverture du moteur en triennale, le câblage et l\'armoire électrique.']]],
+ ['AC23.03','Diagnostiquer un dysfonctionnement dans un système','Aéroport de Nice : au démarrage à vide, un groupe ne donnait aucune tension. Après le contrôle du régulateur de tension (AVR), nous avons mesuré de plus en plus près de l\'alternateur, jusqu\'à ses barres, puis trouvé le pont de diodes détruit. À l\'IUT, sur la carte du robot suiveur de ligne : signal triangulaire absent, causé par deux entrées inversées au routage, réparé en coupant une piste. Et sur le shield moteur CAN : courant moteur jamais mesuré, à cause d\'un mauvais composant U2, remplacé.','img/aero-pont-diodes-1.jpg','Tes mesures de diagnostic (test des diodes, varistance).',[['Ce que j\'ai fait','Les mesures, une partie du démontage et du remontage, et des hypothèses. Nous avons trouvé le pont de diodes détruit ensemble, mon tuteur et moi.'],['Ce qui reste difficile','Trouver la panne exacte et choisir le bon test pour vérifier une hypothèse.']]],
+ ['AC23.04','Identifier la cause racine du dysfonctionnement','Aéroport : la cause racine n\'est pas la diode, mais la fermeture forcée du disjoncteur alors que le groupe était à l\'arrêt. Cogénération : les mesures orientaient vers la sonde lambda, mais la cause était l\'électrovanne d\'arrivée de gaz, avec un changement de nature du gaz.','img/aero-pont-diodes-2.jpg','La méthode utilisée (5 pourquoi, arbre des causes) et ta recommandation.',[['Ce que j\'ai retenu','Sur la cogénération, notre premier suspect n\'était pas la vraie cause. Une mesure anormale ne suffit pas, il faut la confirmer.'],['Avec mon tuteur','La recherche de panne : je propose des hypothèses et nous les vérifions ensemble.']]]];
 $('#verbs').innerHTML=VB.map((v,i)=>`<button class="card lift vb" data-i="${i}" style="--c:${v.c}"><h4>${v.n}</h4><p>${v.s}</p>${v.me?'<span class="tag o" style="margin-top:10px">Ma compétence</span>':''}</button>`).join('');
 const vb=i=>{$$('.vb').forEach(b=>b.classList.toggle('on',+b.dataset.i===i));const v=VB[i];
  $('#vbd').innerHTML=`<h4 style="font-size:22px">${v.n} ${v.s}</h4><div class="lv">${v.lv.map(l=>`<div><h5>${l[0]}</h5><ul>${l[1].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('')}</div>${v.me?'<a class="btn l" style="margin-top:14px" href="#entreprise" data-jump="comp-ent">Voir comment je la mets en pratique en alternance →</a>':''}`;$$('[data-jump]').forEach(a=>a.onclick=e=>{e.preventDefault();location.hash='entreprise';setTimeout(()=>document.getElementById(a.dataset.jump).scrollIntoView({behavior:'smooth'}),350)});bindLb()};
 $$('.vb').forEach(b=>b.onclick=()=>vb(+b.dataset.i));vb(2);
-$('#acent').innerHTML=ACS.map((a,k)=>`<details class="ac"${k?'':' open'}><summary><span class="code">${a[0]}</span><span class="tt">${a[1]}</span><svg class="ch" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></summary><div class="bd"><div><h6>Situation</h6><p>${a[2]}</p><div class="tw"><h6 style="margin-top:14px">Autocritique</h6><div class="todo" style="margin:0"><b>À rédiger :</b> ce que tu maîtrises, ce que tu fais encore accompagné, ce que tu améliorerais.</div></div></div><div><h6>Preuve</h6>${a[3]?`<img src="${a[3]}" alt="Preuve ${a[0]}">`:'<div class="ph" style="min-height:140px">Preuve à ajouter</div>'}<div class="todo"><b>À ajouter :</b> ${a[4]}</div></div></div></details>`).join('');bindLb();
+$('#acent').innerHTML=ACS.map((a,k)=>`<details class="ac"${k?'':' open'}><summary><span class="code">${a[0]}</span><span class="tt">${a[1]}</span><svg class="ch" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></summary><div class="bd"><div><h6>Situation</h6><p>${a[2]}</p><div class="crit"><h6>Mon auto-évaluation</h6><dl>${a[5].map(c=>`<dt>${c[0]}</dt><dd>${c[1]}</dd>`).join('')}</dl></div></div><div><h6>Preuve</h6>${a[3]?`<img src="${a[3]}" alt="Preuve ${a[0]}">`:'<div class="ph" style="min-height:140px">Preuve à ajouter</div>'}<div class="todo"><b>À ajouter :</b> ${a[4]}</div></div></div></details>`).join('');bindLb();
 
 /* visionneuse */
 const lb=$('#lb');function bindLb(){$$('.gal img,.ac .bd img').forEach(im=>im.onclick=()=>{lb.querySelector('img').src=im.src;lb.querySelector('p').textContent=im.alt;lb.classList.add('on')})}bindLb();lb.onclick=()=>lb.classList.remove('on','cg');
@@ -681,15 +665,26 @@ const CAT=[
  ['cogen','img/cat/cogen-alarme-courant.jpg','Alarme en cours','Cogénération · dépannage'],
  ['cogen','img/cat/cogen-journal-alarmes.jpg','Journal des alarmes','Cogénération · dépannage'],
  ['cogen','img/cat/cogen-regulation-lambda.jpg','Écran de régulation lambda','Cogénération · dépannage']];
-(()=>{const g={};CAT.forEach(c=>(g[c[0]]=g[c[0]]||[]).push(c));const k=['archet','aero','cannes','cogen'],o=[];for(let i=0;o.length<CAT.length;i++)k.forEach(s=>g[s][i]&&o.push(g[s][i]));CAT.splice(0,CAT.length,...o)})();
-const CF=[['all','Toutes'],['archet','Hôpital de l\'Archet'],['aero','Aéroport de Nice'],['cannes','CH de Cannes'],['cogen','Cogénération']];
-$('#cfil').innerHTML=CF.map((f,i)=>`<button data-f="${f[0]}"${i?'':' class="on"'}>${f[1]} (${f[0]==='all'?CAT.length:CAT.filter(c=>c[0]===f[0]).length})</button>`).join('');
-$('#cat').innerHTML=CAT.map((c,i)=>`<figure data-s="${c[0]}" data-i="${i}"><img src="${c[1]}" alt="${c[2]}" loading="lazy"><figcaption><b>${c[2]}</b>${c[3]}</figcaption></figure>`).join('');
-let cf='all',cx=false;const LIM=12;
-const catUp=()=>{let n=0,t=0;$$('#cat figure').forEach(f=>{const ok=cf==='all'||f.dataset.s===cf;if(ok)t++;const sh=ok&&(cx||n<LIM);if(sh)n++;f.classList.toggle('hide',!sh)});const m=$('#cmore');m.style.display=t>LIM?'':'none';m.textContent=cx?'Afficher moins':'Voir toutes les photos ('+t+')'};
-$$('#cfil button').forEach(b=>b.onclick=()=>{$$('#cfil button').forEach(x=>x.classList.toggle('on',x===b));cf=b.dataset.f;cx=false;catUp()});
-$('#cmore').onclick=()=>{const was=cx;cx=!cx;catUp();if(was)$('#catalogue').scrollIntoView({behavior:'smooth'})};catUp();
-let cur=-1;const vis=()=>$$('#cat figure:not(.hide)').map(f=>+f.dataset.i);
+/* photos : site > thème > fichiers */
+const SITES=[
+ ['archet','Hôpital de l\'Archet','3 groupes Caterpillar de 1,5 MW, ouverts pour leur révision triennale.',[
+  ['Les groupes et la salle',['archet-groupe-complet','archet-salle-groupe1','archet-v16-culasses','archet-moteur-flanc','archet-alternateur','archet-tuyauterie','archet-transformateurs']],
+  ['Moteur ouvert pendant la triennale',['archet-carter-ouvert','archet-vilebrequin-bielle','archet-culbuteurs-1','archet-culbuteurs-2','archet-couvre-culasse']]]],
+ ['aero','Aéroport de Nice','4 groupes, 8 MW au total : la révision triennale, puis le diagnostic d\'un incident de couplage.',[
+  ['Les groupes et leur commande',['aero-c175-salle','aero-c175','aero-c175-ensemble','aero-c175-flanc','aero-c175-filtres','aero-c175-avant','aero-alternateur','aero-ge3','aero-3516','aero-emcp']],
+  ['La révision triennale',['aero-vidange','aero-liquide-refroidissement','aero-intervention']],
+  ['L\'incident de couplage',['aero-excitatrice-poster','aero-pont-diodes-1','aero-pont-diodes-2','aero-diodes-groupe2','aero-alternateur-reperes','aero-alternateur-interieur']]]],
+ ['cannes','CH de Cannes','Visite de contrôle des 4 groupes MTU du centre hospitalier.',[
+  ['Les groupes MTU',['cannes-salle','cannes-groupe2-face','cannes-groupe2-echangeur','cannes-groupe4','cannes-mtu-culasses']],
+  ['Armoires et couplage',['cannes-pupitre-couplage','cannes-armoires','cannes-local-cellules','cannes-plan']]]],
+ ['cogen','Cogénération','Dépannage d\'un module à moteur à gaz : la sonde lambda était suspectée, la cause était l\'électrovanne d\'arrivée de gaz.',[
+  ['Le module',['cogen-module','cogen-moteur-gaz','cogen-moteur-vase','cogen-alternateur']],
+  ['Le dépannage',['cogen-journal-alarmes','cogen-alarme-souscharge','cogen-alarme-courant','cogen-regulation-lambda','cogen-sonde-lambda']]]]];
+const idx=f=>CAT.findIndex(c=>c[1].endsWith('/'+f+'.jpg'));
+$('#cfil').innerHTML=SITES.map((s,i)=>`<button data-f="${s[0]}"${i?'':' class="on"'} aria-pressed="${!i}">${s[1]} (${s[3].reduce((n,l)=>n+l[1].length,0)})</button>`).join('');
+$('#cat').innerHTML=SITES.map((s,i)=>`<div class="site${i?'':' on'}" data-s="${s[0]}"><p>${s[2]}</p>${s[3].map(l=>`<div class="lot"><h4>${l[0]}</h4><div>${l[1].map(f=>{const k=idx(f),c=CAT[k];return `<figure data-i="${k}"><img src="${c[1]}" alt="${c[2]}" loading="lazy"><figcaption>${c[2]}</figcaption></figure>`}).join('')}</div></div>`).join('')}</div>`).join('');
+$$('#cfil button').forEach(b=>b.onclick=()=>{$$('#cfil button').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});$$('#cat .site').forEach(d=>d.classList.toggle('on',d.dataset.s===b.dataset.f))});
+let cur=-1;const vis=()=>$$('#cat .site.on figure').map(f=>+f.dataset.i);
 const showC=i=>{cur=i;const c=CAT[i];lb.querySelector('img').src=c[1];lb.querySelector('p').textContent=c[2]+' · '+c[3];lb.classList.add('on','cg')};
 $$('#cat figure').forEach(f=>f.onclick=()=>showC(+f.dataset.i));
 lb.insertAdjacentHTML('beforeend','<button class="nv pv" aria-label="Photo précédente">‹</button><button class="nv nx" aria-label="Photo suivante">›</button>');
@@ -712,54 +707,26 @@ $$('#itabs button').forEach(b=>b.onclick=()=>{$$('#itabs button').forEach(x=>x.c
  const sel=i=>{$$('.pin').forEach(p=>p.classList.toggle('on',+p.dataset.i===i));$$('.ag').forEach(p=>p.classList.toggle('on',+p.dataset.i===i))};
  $$('.pin,.ag').forEach(p=>p.onclick=()=>sel(+p.dataset.i));sel(0)})();
 
-/* simulateur */
-(()=>{const G=[['rpm','Régime','tr/min',0,1800,0],['hz','Fréquence','Hz',0,60,1],['v','Tension','V',0,480,0],['kw','Puissance','kW',0,1600,0],['a','Courant','A',0,3000,0],['oil','Pression d\'huile','bar',0,7,1],['tw','Temp. eau','°C',0,110,0],['bat','Batteries','V',0,30,1],['fuel','Gazole','L/h',0,450,0]];
- $('#gauges').innerHTML=G.map(g=>`<div class="g" id="g-${g[0]}"><svg viewBox="0 0 120 70"><path d="M10 64A50 50 0 0 1 110 64" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="9" stroke-linecap="round"/><path class="arc" d="M10 64A50 50 0 0 1 110 64" fill="none" stroke="#F19914" stroke-width="9" stroke-linecap="round" stroke-dasharray="157" stroke-dashoffset="157"/></svg><div class="v">0</div><div class="u">${g[1]} · ${g[2]}</div></div>`).join('');
- const S={st:'off',rpm:0,brk:false,load:0,tw:40,oil:0,fault:null,dip:0,t:0};
- const setG=(k,v)=>{const g=G.find(x=>x[0]===k),el=$('#g-'+k);el.querySelector('.arc').style.strokeDashoffset=157*(1-Math.max(0,Math.min(1,(v-g[3])/(g[4]-g[3]))));el.querySelector('.v').textContent=fr(v,g[5])};
- const st=(t,c)=>{const e=$('#st');e.textContent=t;e.className='state '+(c||'')};
- const rl=()=>{S.load=0;$('#load').value=0;$('#loadv').textContent='0 %'};
- const btn=()=>{const run=S.st==='run';$('#bStart').disabled=S.st!=='off';$('#bStop').disabled=S.st==='off'||(S.st==='stop'&&!!S.fault);$('#bBrk').disabled=!run||Math.abs(S.rpm/30-50)>.5;$('#bBrk').textContent=S.brk?'Ouvrir le disjoncteur':'Fermer le disjoncteur';$('#load').disabled=!(run&&S.brk);$('#bFlt').disabled=!(run&&S.brk&&S.load>=30)||!!S.fault;$('#bFlt').title=$('#bFlt').disabled?'Disponible quand le groupe débite au moins 30 % de charge':''};
- $('#bStart').onclick=()=>{S.st='crank';S.t=0;st('Démarrage…')};
- $('#bStop').onclick=()=>{S.st='stop';S.brk=false;rl();st('Arrêt en cours')};
- $('#bBrk').onclick=()=>{S.brk=!S.brk;if(!S.brk)rl()};
- $('#load').oninput=e=>{const n=+e.target.value;S.dip+=(n-S.load)*.045;S.load=n;$('#loadv').textContent=n+' %'};
- const F=[
-  {id:'tw',n:'Température d\'eau élevée',c:'Le niveau de liquide de refroidissement est correct et il n\'y a pas de fuite. La courroie de la pompe à eau patine et elle est lisse.',o:['Thermostat bloqué ouvert','Courroie de pompe à eau usée et détendue','Sonde de température en défaut'],k:1,f:'Cause racine : courroie de pompe à eau usée. Action : remplacer la courroie, régler sa tension et ajouter son contrôle à la gamme préventive.'},
-  {id:'oil',n:'Pression d\'huile basse',c:'Le niveau d\'huile est au minimum, avec une trace d\'huile fraîche sous le carter, près du joint d\'une trappe de visite.',o:['Joint de trappe de visite qui fuit','Pompe à huile usée','Huile trop épaisse pour la saison'],k:0,f:'Cause racine : joint de trappe défectueux. Action : remplacer le joint au bon couple de serrage, faire l\'appoint, surveiller le niveau.'},
-  {id:'hz',n:'Sous-fréquence en charge',c:'À vide, le groupe tient 50 Hz. En charge, la fréquence chute et le moteur fume noir. Le préfiltre à gazole est encrassé.',o:['Régulateur de tension déréglé','Filtres à gazole colmatés : le moteur manque de carburant','Alternateur en court-circuit'],k:1,f:'Cause racine : filtres colmatés, donc débit de gazole insuffisant en charge. Action : remplacer les filtres, purger le circuit, contrôler la cuve.'}];
- $('#bFlt').onclick=()=>{S.fault={...F[Math.floor(Math.random()*3)]}};
- const diag=f=>{const d=$('#diag');d.className='on';d.innerHTML=`<h4>⚠ ${f.n}</h4><p style="margin:0;font-size:14.5px">Le groupe s'est arrêté en sécurité. <b>Diagnostic :</b> ${f.c}</p><p style="margin:10px 0 0"><b>Quelle est la cause racine ?</b></p><div class="opts">${f.o.map((o,i)=>`<button data-i="${i}">${o}</button>`).join('')}</div><div class="fb" style="margin-top:10px;font-size:14.5px"></div>`;
-  d.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{const ok=+b.dataset.i===f.k;d.querySelectorAll('.opts button').forEach(x=>x.className=+x.dataset.i===f.k?'good':(x===b?'bad':''));d.querySelector('.fb').innerHTML=(ok?'<b style="color:#2E7D32">Bonne réponse.</b> ':'<b style="color:#C0392B">Pas tout à fait.</b> ')+f.f+'<br><button class="btn" style="margin-top:10px;padding:8px 14px;font-size:13px" id="rst">Réarmer le groupe</button>';$('#rst').onclick=()=>{S.fault=null;S.st='off';S.tw=Math.min(S.tw,60);d.className='';st('Arrêt');$$('.g').forEach(g=>g.classList.remove('al'))}})};
- let last=performance.now();
- const loop=now=>{const dt=Math.min(.1,(now-last)/1000);last=now;S.t+=dt;const P=S.brk?S.load*15:0;
-  if(S.st==='crank'){S.rpm=Math.min(1500,S.rpm+(S.t<1.2?180:900)*dt);if(S.rpm>=1500){S.st='run';st('En marche · 50 Hz','run')}}
-  else if(S.st==='run'){S.dip*=Math.pow(.25,dt);let tg=1500-S.dip*30;
-   if(S.fault){S.fault.t=(S.fault.t||0)+dt;if(S.fault.id==='hz')tg=1500-(60+S.load*1.2)*Math.min(1,S.fault.t/3);if(S.fault.id==='tw')S.tw+=9*dt}
-   S.rpm+=(tg-S.rpm)*Math.min(1,dt*4);
-   if(S.fault&&((S.fault.id==='tw'&&S.tw>98)||(S.fault.id==='oil'&&S.oil<1.5)||(S.fault.id==='hz'&&S.rpm/30<47.5))){$('#g-'+S.fault.id).classList.add('al');S.st='stop';S.brk=false;rl();st('Défaut · arrêt','al');$('#calc').textContent='Groupe arrêté par sa sécurité.';diag(S.fault)}}
-  else if(S.st==='stop'){S.rpm=Math.max(0,S.rpm-700*dt);if(S.rpm===0&&!S.fault){S.st='off';st('Arrêt')}}
-  const run=S.rpm>0,hz=S.rpm/30,v=S.rpm>1200?400*Math.min(1,(S.rpm-1200)/300)*(hz/50):0;
-  let oT=run?4.6*Math.min(1,S.rpm/1500):0;if(S.fault&&S.fault.id==='oil'&&S.st==='run'){S.fault.o=(S.fault.o??4.6)-1.1*dt;oT=S.fault.o}S.oil+=(oT-S.oil)*Math.min(1,dt*3);
-  if(!(S.fault&&S.fault.id==='tw'))S.tw+=((run?72+S.load*.12:40)-S.tw)*dt*.15;
-  const I=P>0&&v>0?P*1000/(Math.sqrt(3)*v*.8):0;
-  setG('rpm',S.rpm);setG('hz',hz);setG('v',v);setG('kw',P);setG('a',I);setG('oil',S.oil);setG('tw',S.tw);setG('bat',S.st==='crank'&&S.t<1.2?21.5:(run?27.6:25.4));setG('fuel',run?18+P*.24:0);
-  if(S.st==='run')$('#calc').innerHTML=`f = p·n/60 = 2 × ${fr(Math.round(S.rpm))} / 60 = <b>${fr(hz,1)} Hz</b><br>I = P / (√3 · U · cos φ) = ${fr(Math.round(P*1000))} / (1,732 × ${fr(Math.round(v))} × 0,8) = <b>${fr(Math.round(I))} A</b>`;
-  btn();requestAnimationFrame(loop)};requestAnimationFrame(loop)})();
 
 /* projets */
 const PJ=[
  {c:'ent iut',tag:'Projet tutoré S3',i:'bolt',img:'img/cap-groupe-allianz.jpg',imgAlt:'Groupe Cap Générateur Rental Power devant l\'Allianz Riviera (photo Cap Générateur)',t:'Maintenance et dépannage de groupes électrogènes',r:'Présentation de mes missions de maintenance de groupes électrogènes.',ctx:'Projet tutoré du S3 en alternance. Dépôt du diaporama le 19 février 2027, soutenance le 25 février 2027 devant un jury de 2 enseignants.',obj:'Expliquer le fonctionnement d\'un groupe (démarrage, couplage) et présenter mes interventions : triennales, incident à l\'aéroport, dépannage d\'une cogénération.',res:'Diaporama interactif en préparation.',cp:['Maintenir']},
  {c:'ent',tag:'Entreprise',i:'tool',img:'img/archet-groupe-complet.jpg',imgAlt:'Groupe Caterpillar de l\'hôpital de l\'Archet',t:'Révisions triennales Caterpillar',r:'Hôpital de l\'Archet et aéroport de Nice Côte d\'Azur.',ctx:'Maintenance préventive lourde sur des groupes de secours de sites critiques : 3 × 1,5 MW à l\'Archet, 2 × 2,5 MW + 2 × 1,5 MW à l\'aéroport.',obj:'Contrôler les organes internes des moteurs avant qu\'une panne n\'arrive, pour garantir le démarrage en cas de coupure du réseau.',res:'Groupes révisés et remis en service.',todo:'Ta part précise du travail et les mesures relevées.',cp:['Maintenir']},
- {c:'ent',tag:'Entreprise',i:'tool',img:'img/aero-pont-diodes-1.jpg',imgAlt:'Pont de diodes tournantes de l\'excitatrice',t:'Diagnostic d\'un incident de couplage',r:'Varistance et diodes tournantes détruites à l\'aéroport.',ctx:'Une semaine après la triennale, un groupe ne se synchronisait plus pendant des essais.',obj:'Trouver la panne, puis sa cause racine.',res:'Cause racine : fermeture forcée du disjoncteur, groupe à l\'arrêt. La varistance et 2 diodes sur 6 ont été remplacées.',todo:'À faire valider par ton maître d\'apprentissage.',cp:['Maintenir','Vérifier']},
- {c:'iut',tag:'Projet tutoré BUT 1',i:'robot',t:'Robot suiveur de ligne',r:'Conception d\'un robot capable de suivre une ligne au sol.',ctx:'Projet tutoré de 1ʳᵉ année de BUT GEII.',obj:'Concevoir et réaliser un robot qui suit une ligne.',res:'',todo:'Capteurs, carte, programme, photo ou vidéo du robot.',cp:['Concevoir']},
+ {c:'ent',tag:'Entreprise',i:'tool',img:'img/aero-pont-diodes-1.jpg',imgAlt:'Pont de diodes tournantes de l\'excitatrice',t:'Diagnostic d\'un incident de couplage',r:'Varistance et diodes tournantes détruites à l\'aéroport.',ctx:'Une semaine après la triennale, un groupe ne se synchronisait plus pendant des essais. Au démarrage à vide, il ne donnait aucune tension.',obj:'Trouver la panne, puis sa cause racine.',res:'Cause racine : fermeture forcée du disjoncteur, groupe à l\'arrêt. La varistance et 2 diodes sur 6 ont été remplacées.',todo:'À faire valider par ton maître d\'apprentissage.',cp:['Maintenir','Vérifier']},
+ {c:'iut',tag:'SAÉ S2 · BUT 1',i:'robot',img:'img/proj/robot-typon.jpg',imgAlt:'Typon de la carte du robot suiveur de ligne',gal:[['img/proj/robot-typon.jpg','Typon de la carte, dessiné sous KiCad'],['img/proj/robot-oscillo.jpg','Signaux carré et triangulaire relevés à l\'oscilloscope'],['img/proj/robot-schema.jpg','Schéma complet de la carte sous KiCad']],t:'Robot suiveur de ligne',r:'Une carte 100 % analogique qui guide un robot sur une ligne blanche. Panne trouvée et réparée.',ctx:'SAÉ du semestre 2, en binôme avec Sasha Somers-Corre. Le robot a deux moteurs et deux capteurs infrarouges, sans microcontrôleur.',obj:'Concevoir, fabriquer et tester une carte de 45 × 55 mm alimentée en 12 V, qui ralentit le bon moteur quand un capteur voit la ligne.',res:'Au premier essai, le signal triangulaire ne sortait pas. Cause : les entrées du second amplificateur opérationnel étaient inversées au routage. Nous avons coupé une piste et refait les liaisons avec des fils, sans refabriquer la carte. Les 4 fonctions ont ensuite été validées.',app:'Schéma et routage sous KiCad, soudage, mesures à l\'oscilloscope, et surtout remonter d\'un symptôme à sa cause.',cp:['Concevoir','Vérifier'],docs:[{t:'Procédure de fabrication',d:'Contrôle, soudage, tests, puis schéma, typon et implantation, 5 pages',k:'fab',n:5}]},
  {c:'iut',tag:'Projet tutoré BUT 1',i:'bat',img:'img/testeur-batterie.jpg',imgAlt:'Carte électronique du testeur de batterie, avec ses LED rouge, jaune et verte',gal:[['img/testeur-batterie.jpg','Carte électronique du testeur de batterie']],t:'Testeur de batterie',r:'Une carte électronique qui indique l\'état de charge d\'une batterie avec 3 LED.',ctx:'Projet tutoré de 1ʳᵉ année de BUT GEII, réalisé en binôme avec Sasha Somers-Corre.',obj:'Évaluer l\'état de charge d\'une batterie : on mesure sa tension et on la compare à des seuils réglés à l\'avance.',res:'Carte fonctionnelle : la LED verte, jaune ou rouge s\'allume selon le niveau de charge. Le circuit associe des composants discrets (résistances, diodes, potentiomètre de réglage) et un circuit intégré, montés sur circuit imprimé.',app:'Bases de l\'électronique analogique, lecture de schémas, câblage sur circuit imprimé, test et validation d\'un montage.',cp:['Concevoir','Vérifier']},
- {c:'iut',tag:'Challenge · IUT',i:'arm',img:'img/staubli-robot.jpg',imgAlt:'L\'équipe de l\'IUT programme le robot Stäubli pendant le VAL Robot Challenge',gal:[['img/staubli-robot.jpg','Programmation du robot Stäubli pendant le challenge'],['img/staubli-equipe.jpg','Les équipes devant la cellule robotique Stäubli']],t:'VAL Robot Challenge · Stäubli',r:'Programmation d\'un robot industriel en équipe. 3ᵉ place au niveau régional.',ctx:'Challenge de robotique organisé par Stäubli, d\'octobre à décembre 2025. J\'ai représenté l\'IUT de Montpellier-Sète avec deux camarades, Sasha Somers-Corre et Clément Fouques.',obj:'Programmer un robot industriel en langage VAL, sur le robot réel et sur simulateur, pour manipuler des objets et optimiser ses trajectoires. Réaliser aussi des actions de maintenance sur le robot.',res:'3ᵉ place au niveau régional et certificat « Initiation à la programmation robotique industrielle » (décembre 2025).',app:'Déplacements articulaires et cartésiens, repères (robot, outil), trajectoires (vitesse, accélération, lissage), séquencement des tâches, maintenance robotique de 1er niveau, travail en sécurité avec les robots, travail en équipe.',cp:['Maintenir']}];
+ {c:'iut',tag:'Challenge · IUT',i:'arm',img:'img/staubli-robot.jpg',imgAlt:'L\'équipe de l\'IUT programme le robot Stäubli pendant le VAL Robot Challenge',gal:[['img/staubli-robot.jpg','Programmation du robot Stäubli pendant le challenge'],['img/staubli-equipe.jpg','Les équipes devant la cellule robotique Stäubli']],t:'VAL Robot Challenge · Stäubli',r:'Programmation d\'un robot industriel en équipe. 3ᵉ place au niveau régional.',ctx:'Challenge de robotique organisé par Stäubli, d\'octobre à décembre 2025. J\'ai représenté l\'IUT de Montpellier-Sète avec deux camarades, Sasha Somers-Corre et Clément Fouques.',obj:'Programmer un robot industriel en langage VAL, sur le robot réel et sur simulateur, pour manipuler des objets et optimiser ses trajectoires. Réaliser aussi des actions de maintenance sur le robot.',res:'3ᵉ place au niveau régional et certificat « Initiation à la programmation robotique industrielle » (décembre 2025).',app:'Déplacements articulaires et cartésiens, repères (robot, outil), trajectoires (vitesse, accélération, lissage), séquencement des tâches, maintenance robotique de 1er niveau, travail en sécurité avec les robots, travail en équipe.',cp:['Maintenir']},
+ {c:'iut',tag:'SAÉ S2 · BUT 1',i:'bolt',img:'img/proj/malaxeur-ihm.jpg',imgAlt:'Écran de supervision du malaxeur sous Control Expert',gal:[['img/proj/malaxeur-ihm.jpg','Écran de supervision pendant la mise au point, avant correction des mesures'],['img/proj/malaxeur-pt100.jpg','Comparaison des montages de la sonde Pt100'],['img/proj/malaxeur-grafcet.jpg','Grafcet du cycle en 8 phases']],t:'Malaxeur industriel',r:'Vérification et dépannage d\'une machine automatisée : capteur, programme et sécurités.',ctx:'SAÉ du semestre 2, en binôme avec Sasha Somers-Corre, sur un malaxeur piloté par un automate Schneider et un variateur ATV.',obj:'Contrôler la chaîne de mesure de température, corriger deux programmes en défaut, puis valider le cycle de 8 phases.',res:'Sonde Pt100 contrôlée à l\'ohmmètre : environ 109 Ω pour 23 °C ambiants. Le montage 4 fils est le plus proche de la référence. Programme corrigé, cycle et arrêts de sécurité testés et validés.',app:'Tester une chaîne de mesure maillon par maillon : sonde, conditionneur, entrée automate, calcul, affichage.',cp:['Vérifier']},
+ {c:'iut',tag:'SAÉ S1 · BUT 1',i:'bolt',img:'img/proj/cablage-garage.jpg',imgAlt:'Schéma multifilaire du garage',gal:[['img/proj/cablage-garage.jpg','Schéma multifilaire du garage'],['img/proj/cablage-couloir.jpg','Schéma multifilaire du couloir, avec télérupteur']],t:'Câblage domestique',r:'Schémas, câblage et recette d\'une installation selon la norme NF C 15-100.',ctx:'SAÉ du semestre 1, en binôme avec Sasha Somers-Corre : un garage et un couloir câblés sur maquette.',obj:'Dimensionner et câbler un simple allumage, un va-et-vient, un télérupteur et deux prises 16 A, puis prouver que l\'installation est sûre.',res:'Prises en 2,5 mm² sous 16 A, éclairage en 1,5 mm² sous 10 A. Contrôles hors tension, 230 V aux prises et test du différentiel : tous conformes.',app:'Travailler hors tension, contrôler avant de mettre en service, et tracer chaque test dans un cahier de recette.',cp:['Vérifier']},
+ {c:'iut',tag:'Projet tutoré S2 · BUT 1',i:'bat',img:'img/projets/veilleuse-allumee.jpg',imgAlt:'La veilleuse allumée, branchée sur sa carte STM32',gal:[['img/projets/veilleuse-allumee.jpg','La veilleuse en fonctionnement'],['img/projets/veilleuse-carte.jpg','La carte de 60 × 30 mm, soudée'],['img/proj/veilleuse-schema.jpg','Schéma de la carte sous KiCad']],t:'Veilleuse automatique RGB',r:'Une carte et son programme, qui allument une LED de couleur quand il fait sombre.',ctx:'Projet tutoré du semestre 2, en binôme avec Sasha Somers-Corre, encadré par M. Vaillé. J\'ai travaillé sur la carte et sur le programme.',obj:'Concevoir une carte de 60 × 30 mm pour STM32 NUCLEO-F303K8 : mesurer la lumière, la comparer à un seuil et piloter les trois couleurs.',res:'La veilleuse s\'allume seule dans la pénombre et fait défiler les couleurs en PWM à 1 kHz. Trois problèmes réglés : l\'horloge du STM32, la commande PWM inversée, et le seuil de lumière. Le calcul donnait 1918, les essais sur la carte ont conduit à 3000.',app:'Lire une datasheet, dimensionner les résistances et les transistors, router une carte, configurer un STM32. Et surtout : une valeur calculée se vérifie sur la carte.',cp:['Concevoir']},
+ {c:'iut',tag:'SAÉ S3 · BUT 2',i:'bolt',img:'img/proj/shield-banc-courant.jpg',imgAlt:'Schéma du banc de test du shield moteur CAN',gal:[['img/proj/shield-schema.jpg','Schéma électrique de la carte sous KiCad'],['img/proj/shield-banc-courant.jpg','Banc de test : puissance et mesure du courant'],['img/proj/shield-fiche.jpg','Une des dix fiches de mesures']],t:'Shield moteur CAN',r:'Conception et test d\'une carte qui pilote un moteur par bus CAN. Panne trouvée et réparée.',ctx:'SAÉ du semestre 3. Carte conçue en binôme avec Paul-Emile Peyrot. Elle se monte sur une NUCLEO-F303RE et commande un moteur à courant continu.',obj:'Concevoir la carte, puis écrire une procédure de test que n\'importe quel technicien peut suivre pour dire si elle est bonne ou non.',res:'Procédure de 13 pages avec 10 fiches de mesures, du test de courts-circuits au bus CAN. Chaque fiche donne le montage, les étapes, les valeurs attendues et le critère PASS ou NO PASS. Aux essais, la tension était bien mesurée mais jamais le courant moteur. Cause : le composant U2, l\'amplificateur de la chaîne de mesure, n\'était pas le bon modèle. Une fois remplacé, la mesure a fonctionné.',app:'Tester dans le bon ordre : hors tension, puis sans programme, puis avec. Fixer la valeur attendue avant de mesurer. Et vérifier la référence d\'un composant avant de le souder.',cp:['Concevoir','Vérifier'],docs:[{t:'Procédure de test',d:'10 fiches de mesures, 13 pages',k:'test',n:13}]},
+ {c:'iut',tag:'SAÉ S2 · BUT 1',i:'robot',img:'img/projets/tracker-tete.jpg',imgAlt:'Tête du tracker de lumière, avec ses deux capteurs',gal:[['img/projets/tracker-tete.jpg','La tête du tracker, avec ses deux capteurs de lumière'],['img/projets/tracker-banc.jpg','Essais au banc avec la carte STM32'],['img/proj/tracker-schema.jpg','Schéma fonctionnel du tracker']],t:'Tracker de lumière',r:'Un moteur pas à pas qui oriente un disque vers la source de lumière.',ctx:'SAÉ du semestre 2, en équipe de quatre, sur la carte Tracker fournie par l\'IUT.',obj:'Programmer un STM32 pour comparer deux capteurs de lumière et tourner vers le côté le plus éclairé, sans dépasser les fins de course.',res:'Programme construit en 5 étapes : commande du moteur en demi-pas, guidage logique, guidage analogique avec seuil, fins de course par capteurs inductifs, puis balayage automatique pour chercher la lumière.',app:'Découper un programme en étapes simples, commander un moteur pas à pas, et protéger la mécanique par des fins de course.',cp:['Concevoir']}];
 const card=(p,i)=>`<button class="card lift pc" data-c="${p.c}" data-i="${i}"><div class="im" ${p.img?`style="background-image:url(${p.img})" role="img" aria-label="${p.imgAlt}"`:''}>${p.img?'':svg(p.i)}</div><div class="tx"><div><span class="tag">${p.tag}</span></div><h4>${p.t}</h4><p>${p.r}</p><div class="more">Ouvrir la fiche →</div></div></button>`;
 $('#pg').innerHTML=PJ.map(card).join('');$('#feat').innerHTML=[0,5,1].map(i=>card(PJ[i],i)).join('');
-const openP=i=>{const p=PJ[i];$('#pfb').innerHTML=`<div class="kick">${p.tag}</div><h3 style="font-size:28px;margin-top:6px">${p.t}</h3>${p.gal?`<div class="pgal">${p.gal.map(g=>`<img src="${g[0]}" alt="${g[1]}">`).join('')}</div>`:`<div class="pfh" ${p.img?`style="background-image:url(${p.img})" role="img" aria-label="${p.imgAlt}"`:''}>${p.img?'':svg(p.i)}</div>`}<div class="pfs"><div><h6>Contexte</h6><p>${p.ctx}</p></div><div><h6>Objectif</h6><p>${p.obj}</p></div>${p.res?`<div><h6>Résultat</h6><p>${p.res}</p></div>`:''}${p.app?`<div style="grid-column:1/-1"><h6>Ce que j'ai appris</h6><p>${p.app}</p></div>`:''}${p.cp.length?`<div><h6>Compétence BUT</h6><p>${p.cp.map(c=>`<span class="tag">${c}</span>`).join('')}</p></div>`:''}</div>${p.todo?`<div class="todo"><b>À compléter :</b> ${p.todo}</div>`:''}`;$('#m-proj').classList.add('on');$$('#pfb .pgal img').forEach(im=>im.onclick=()=>{lb.querySelector('img').src=im.src;lb.querySelector('p').textContent=im.alt;lb.classList.add('on')})};
+const DV=document.createElement('div');DV.id='dv';DV.setAttribute('role','dialog');DV.setAttribute('aria-modal','true');document.body.append(DV);let dvB=null;const closeDoc=()=>{DV.classList.remove('on');DV.innerHTML='';if(dvB)dvB.focus()};const openDoc=(d,b)=>{dvB=b;DV.setAttribute('aria-label',d.t);DV.innerHTML=`<div class="dvh"><b>${d.t}</b><button type="button">Fermer</button></div><div class="dvp" tabindex="0">${Array.from({length:d.n},(_,i)=>`<img loading="lazy" src="img/docs/${d.k}-${String(i+1).padStart(2,'0')}.jpg" alt="${d.t}, page ${i+1} sur ${d.n}">`).join('')}</div>`;DV.querySelector('button').onclick=closeDoc;DV.classList.add('on');DV.querySelector('button').focus()};addEventListener('keydown',e=>{if(!DV.classList.contains('on'))return;if(e.key==='Escape'){e.stopImmediatePropagation();closeDoc()}if(e.key==='Tab'){e.preventDefault();const f=[DV.querySelector('button'),DV.querySelector('.dvp')];f[document.activeElement===f[0]?1:0].focus()}},true);const openP=i=>{const p=PJ[i];$('#pfb').innerHTML=`<div class="kick">${p.tag}</div><h3 style="font-size:28px;margin-top:6px">${p.t}</h3>${p.gal?`<div class="pgal">${p.gal.map(g=>`<img src="${g[0]}" alt="${g[1]}">`).join('')}</div>`:`<div class="pfh" ${p.img?`style="background-image:url(${p.img})" role="img" aria-label="${p.imgAlt}"`:''}>${p.img?'':svg(p.i)}</div>`}${(p.docs||[]).map((d,n)=>`<button class="docb" type="button" data-n="${n}"><img src="img/docs/${d.k}-01.jpg" alt=""><span><b>${d.t}</b><small>${d.d}</small></span><em>Lire le document</em></button>`).join('')}<div class="pfs"><div><h6>Contexte</h6><p>${p.ctx}</p></div><div><h6>Objectif</h6><p>${p.obj}</p></div>${p.res?`<div style="grid-column:1/-1"><h6>Résultat</h6><p>${p.res}</p></div>`:''}${p.app?`<div style="grid-column:1/-1"><h6>Ce que j'ai appris</h6><p>${p.app}</p></div>`:''}${p.cp.length?`<div><h6>Compétence BUT</h6><p>${p.cp.map(c=>`<span class="tag">${c}</span>`).join('')}</p></div>`:''}</div>${p.todo?`<div class="todo"><b>À compléter :</b> ${p.todo}</div>`:''}`;$('#m-proj').classList.add('on');$$('#pfb .docb').forEach(b=>b.onclick=()=>openDoc(p.docs[+b.dataset.n],b));$$('#pfb .pgal img').forEach(im=>im.onclick=()=>{lb.querySelector('img').src=im.src;lb.querySelector('p').textContent=im.alt;lb.classList.add('on')})};
 $$('.pc').forEach(c=>c.onclick=()=>openP(+c.dataset.i));
-$$('#fil button').forEach(b=>b.onclick=()=>{$$('#fil button').forEach(x=>x.classList.toggle('on',x===b));$$('#pg .pc').forEach(c=>c.classList.toggle('hide',!(b.dataset.f==='all'||c.dataset.c.includes(b.dataset.f))))});
+const RANG=[0,1,2,9,8,10,3,6,7,5,4],LIEU=c=>c.dataset.c.startsWith('ent')?'ent':'iut';RANG.forEach(i=>{const c=$(`#pg .pc[data-i="${i}"]`);if(c)$('#pg').append(c)});
+$$('#fil button').forEach(b=>{const n=$$('#pg .pc').filter(c=>LIEU(c)===b.dataset.f).length;b.querySelector('small').textContent=n+' projets';b.onclick=()=>{$$('#fil button').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-expanded',x===b)});$('#fil').classList.add('fait');$$('#pg .pc').forEach(c=>c.classList.toggle('hide',LIEU(c)!==b.dataset.f));$('#pgt').textContent=b.dataset.f==='ent'?'Mes projets en entreprise':'Mes projets à l\'IUT';$('#pgt').hidden=$('#pg').hidden=false;$('#pg').classList.remove('app');void $('#pg').offsetWidth;$('#pg').classList.add('app');const y=$('#pgt').getBoundingClientRect().top;if(y>innerHeight*.7)$('#pgt').scrollIntoView({behavior:RM?'auto':'smooth',block:'start'})}});
 
 /* fenêtres */
 $$('[data-modal]').forEach(b=>b.onclick=()=>$('#m-'+b.dataset.modal).classList.add('on'));
@@ -767,150 +734,281 @@ $$('.modal').forEach(m=>m.onclick=e=>{if(e.target===m||e.target.classList.contai
 addEventListener('keydown',e=>{if(e.key==='Escape'){$$('.modal').forEach(m=>m.classList.remove('on'));lb.classList.remove('on')}});
 show();
 </script>
-<style id="polish">
-/* ===== Finition visuelle : couche ajoutée, ne change ni textes ni logique ===== */
-:root{--ease:cubic-bezier(.2,.8,.2,1);--sh:0 1px 2px rgba(26,20,51,.04),0 14px 34px -20px rgba(26,20,51,.18)}
-html{scroll-behavior:auto}
-body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-h1,h2,h3,h4{letter-spacing:-.025em}
-main{padding-top:clamp(28px,4vw,56px)}
-
-/* typographie : hiérarchie plus nette */
-.kick{display:inline-flex;align-items:center;gap:10px;font:600 14px "Space Grotesk";letter-spacing:.01em;text-transform:none}
-.kick::before{content:"";width:22px;height:2px;border-radius:2px;background:currentColor;opacity:.55}
-.ttl{font-size:clamp(28px,3.3vw,44px);letter-spacing:-.035em;line-height:1.08;margin:12px 0 14px}
-.sub{font-size:17px;line-height:1.65;max-width:62ch;margin-bottom:28px}
-.hero h2{font-size:clamp(52px,7vw,100px);letter-spacing:-.045em}
-.hero p{font-size:18px;line-height:1.65}
-.phead h2,#p-projets>h2{letter-spacing:-.04em;line-height:1.05}
-.kpi b,.nums b{font-variant-numeric:tabular-nums}
-.kpi b{font-size:clamp(26px,2.4vw,34px);letter-spacing:-.03em;white-space:nowrap}
-
-/* espace et rythme */
-section.blk{margin-top:clamp(72px,9vw,120px)}
-.hero{border-radius:28px;padding:clamp(32px,5vw,72px)}
-.chero{border-radius:28px;min-height:clamp(340px,40vw,460px)}
-.cta{margin-top:clamp(72px,9vw,120px);border-radius:26px;padding:clamp(28px,4vw,48px)}
-.next{margin-top:clamp(56px,7vw,96px)}
+<style id="soin">
+/* ===== Finitions : espacements, états, mouvement ===== */
+:root{--ease-out:cubic-bezier(.23,1,.32,1);--ease-in-out:cubic-bezier(.77,0,.175,1);--mute:#5B5475;--or-d:#9A5A04}
+html{scroll-padding-top:24px}
+body{-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+::selection{background:var(--or);color:var(--oi)}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px;border-radius:6px}
+.skip{position:fixed;left:16px;top:-80px;z-index:99;background:#fff;color:var(--v8);padding:12px 18px;border-radius:10px;font-weight:600}.skip:focus{top:16px}
+.layout{grid-template-columns:272px minmax(0,1fr)}main{min-width:0}@media(max-width:940px){.layout{grid-template-columns:minmax(0,1fr)}}
+h2,h3,h4{text-wrap:balance}p,li{text-wrap:pretty}
+/* un titre par section, sans surtitre qui le répète */
+section.blk{margin-top:88px}section.blk .kick{display:none}
+.ttl{font-size:clamp(27px,3vw,38px);letter-spacing:-.022em;margin:0 0 24px}.ttl+.sub{margin:-12px 0 26px}.sub{font-size:17px;max-width:62ch}
+.rv{opacity:1;transform:none;transition:none}
+.panel.on{animation:entre .32s var(--ease-out)}@keyframes entre{from{opacity:0;transform:translateY(6px)}}
 .chip{animation:none}
-
-/* surfaces : bordures fines, ombres douces */
-.card,.kpi div,.phead .lg,.quote,.next a,.ac,.skp div,.cat figure{border-color:rgba(54,32,122,.09)}
-.card{border-radius:18px;padding:clamp(20px,2.2vw,28px)}
-.kpi div{border-radius:16px;padding:22px}
-.btn{border-radius:12px;padding:13px 22px}
-
-/* transitions entre onglets : fondu + léger glissement */
-.panel.on{animation:pin .6s var(--ease)}
-@keyframes pin{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
-.panel.out{animation:none;opacity:0;transform:translateY(-10px);transition:opacity .18s ease,transform .18s ease}
-
-/* apparitions progressives des grilles */
-.rv.vis :is(.g3,.g4,.yrs,.xp,.mini)>*,.rv.vis.kpi>*{animation:rise .7s var(--ease) backwards}
-.rv.vis :is(.g3,.g4,.yrs,.xp,.mini)>:nth-child(2),.rv.vis.kpi>:nth-child(2){animation-delay:.07s}
-.rv.vis :is(.g3,.g4,.yrs,.xp,.mini)>:nth-child(3),.rv.vis.kpi>:nth-child(3){animation-delay:.14s}
-.rv.vis :is(.g3,.g4,.yrs,.xp,.mini)>:nth-child(4),.rv.vis.kpi>:nth-child(4){animation-delay:.21s}
-.rv.vis :is(.g3,.g4,.yrs,.xp,.mini)>:nth-child(n+5){animation-delay:.28s}
-@keyframes rise{from{opacity:0;transform:translateY(14px)}}
-
-/* barre de progression de lecture */
-#rp{position:fixed;top:0;left:0;right:0;height:3px;z-index:100;pointer-events:none;transform-origin:0 50%;transform:scaleX(var(--p,0));background:linear-gradient(90deg,var(--v6),var(--or))}
-
-/* parallaxe */
-.hero .pic img,.chero>img{will-change:transform}
-.hero .pic img{transform:translate3d(0,var(--py,0px),0)}
-.chero>img{transform:translate3d(0,var(--py,0px),0) scale(1.16)}
-
-/* tilt 3D et ombres qui évoluent */
-.tilt.tilt{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(var(--ty,0px));transition:transform .6s var(--ease),box-shadow .4s,border-color .3s}
-.tilt.tilt.hot{transition:transform .14s linear,box-shadow .4s,border-color .3s}
-.tilt.tilt:hover{box-shadow:calc(var(--sx,0)*1px) calc(24px + var(--sy,0)*1px) 46px -22px rgba(54,32,122,.38),0 2px 4px rgba(26,20,51,.05);border-color:#D4C8F1}
-
-/* boutons magnétiques */
-.mag.mag{transform:translate(var(--mx,0px),var(--my,0px));transition:transform .3s var(--ease),box-shadow .25s,background .25s,border-color .25s,filter .2s}
-.mag.mag:hover{transform:translate(var(--mx,0px),calc(var(--my,0px) - 2px))}
-.btn.l:hover{border-color:var(--v6)}
-.btn.w:hover{background:rgba(255,255,255,.2)}
-
-/* états hover et focus */
-:focus-visible{outline:2.5px solid var(--or);outline-offset:3px;border-radius:8px}
-aside :focus-visible{outline-color:#fff}
-input[type=range]:focus-visible{outline-offset:6px}
-nav a{transition:background .25s,color .25s,transform .25s var(--ease)}
-nav a:hover:not(.on){transform:translateX(3px)}
-.fil button,.itabs button,.sktabs button,.ag{transition:background .25s,color .25s,border-color .25s,box-shadow .25s,transform .2s}
-.fil button:not(.on):hover,.itabs button:not(.on):hover,.sktabs button:not(.on):hover{border-color:var(--v6);color:var(--v7)}
-.ag:not(.on):hover{border-color:#D4C8F1;transform:translateX(3px)}
-.ac{transition:border-color .25s,box-shadow .25s}.ac:hover{border-color:#D4C8F1}.ac[open]{box-shadow:var(--sh)}
-.next a{transition:border-color .25s,box-shadow .3s}.next a:hover{border-color:var(--or)}
-.next .ar{transition:transform .35s var(--ease)}.next a:hover .ar{transform:translateX(6px)}
-.cat figure img,.gal img,.pgal img{transition:transform .9s var(--ease),opacity .25s}
-.cat figure:hover img{transform:scale(1.045)}
-.gal img{transform-origin:center}.gal img:hover{opacity:1;transform:scale(1.015)}
-.modal .mb{animation:pin .4s var(--ease)}
-.modal .x{transition:background .2s,transform .3s var(--ease)}.modal .x:hover{background:var(--v1);transform:rotate(90deg)}
-
-@media(max-width:940px){.layout{grid-template-columns:minmax(0,1fr)}main{padding-top:28px;min-width:0}body{padding-bottom:92px;overflow-x:hidden}
- nav{position:fixed;left:10px;right:10px;bottom:max(10px,env(safe-area-inset-bottom));z-index:60;margin:0;grid-template-columns:repeat(4,1fr);gap:2px;padding:6px;border-radius:20px;background:rgba(23,10,58,.94);backdrop-filter:blur(12px);box-shadow:0 14px 40px -10px rgba(15,8,35,.6)}
- nav a{flex-direction:column;justify-content:center;gap:3px;padding:8px 2px;font-size:11.5px;line-height:1.15;text-align:center;border-radius:14px}
- nav a svg{width:20px;height:20px}nav a:hover:not(.on){transform:none}}
-@media (prefers-reduced-motion:reduce){#rp{transition:none}.chero>img{transform:scale(1.16)}.panel.on,.modal .mb{animation:none}}
+/* boutons et onglets : réponse immédiate à l'appui */
+.btn,.soc a,.soc button,.itabs button,.fil button,.sktabs button,.ctr button,.ag,.tp,.g3d-pas button{transition:transform .16s var(--ease-out),background-color .16s ease,border-color .16s ease,color .16s ease,box-shadow .16s ease}
+.btn:active,.soc a:active,.soc button:active,.itabs button:active,.fil button:active,.sktabs button:active,.ctr button:not(:disabled):active{transform:scale(.97)}
+.btn:hover{transform:none;box-shadow:none}.btn:active{transform:scale(.97)}
+nav a{padding:12px 14px}.itabs button,.fil button{padding:11px 17px}
+.lift,.lift:hover{transform:none}
+@media(hover:hover) and (pointer:fine){.btn:not(.l):not(.w):hover{background:color-mix(in srgb,var(--or) 86%,#fff)}.btn.l:hover{border-color:var(--v6)}.itabs button:not(.on):hover,.fil button:not(.on):hover,.sktabs button:not(.on):hover{border-color:var(--v6);color:var(--v8)}
+.pc .im{transition:transform .4s var(--ease-out)}.pc:hover .im{transform:scale(1.025)}.cat figure img{transition:transform .4s var(--ease-out)}.cat figure:hover{transform:none}.cat figure:hover img{transform:scale(1.03)}}
+/* cartes */
+.card{border-radius:14px}.pole.me{text-align:left}.pole.me .ic{margin:0}.yr.now,.pole.me{border:1px solid var(--or);box-shadow:0 0 0 1px var(--or)}
+.vb,.xc{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start}
+.cert .ic{flex:none}.kpi b,.g .v,.nums b,.calc{font-variant-numeric:tabular-nums}
+.phead h2,.chero h2{letter-spacing:-.025em}.quote{padding:32px}.quote::before{display:none}
+.hero p.typer{margin:0 0 12px}
+@media(min-width:941px){.chero{background:var(--v9)}.chero>img{left:auto;right:0;width:68%;object-position:30% 58%}.chero::before{background:linear-gradient(90deg,var(--v9) 32%,rgba(23,10,58,.7) 47%,rgba(23,10,58,.05) 72%)}.chero .in{max-width:48%}}
+/* galerie : un seul format, plus de trous */
+.cat{columns:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}.cat figure{margin:0}.cat img{aspect-ratio:4/3;object-fit:cover}
+body:not(.notes) .ph{display:none}body:not(.notes) .ac .bd>div:has(>.ph){display:none}
+.modal,.mb{overscroll-behavior:contain}.modal.on{animation:entre .24s var(--ease-out)}.mb{color:var(--ink)}
+/* ===== Vue éclatée ===== */
+.g3d{position:relative;height:680vh;margin-top:88px}
+.g3d-s{position:sticky;top:16px;height:calc(100vh - 32px);height:calc(100dvh - 32px);min-height:500px;border-radius:20px;overflow:hidden;display:grid;grid-template-columns:minmax(260px,31%) minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;background:#fff;border:1px solid var(--line)}
+.g3d-v{grid-column:2;position:relative;background:linear-gradient(180deg,#F2EFF9 0,#E4DEF1 66%,#D8D0E8 100%)}
+.g3d canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab}.g3d canvas:active{cursor:grabbing}
+.g3d-t{grid-column:1;grid-row:1;display:flex;flex-direction:column;justify-content:space-between;gap:20px;padding:30px 26px}
+.g3d-t h3{font-size:18px;line-height:1.35;color:var(--mute);letter-spacing:0;font-weight:500}
+.g3d-d{min-height:270px}
+.g3d-d h4{font-size:clamp(25px,2.2vw,32px);letter-spacing:-.022em;color:var(--v8);margin-bottom:12px}
+.g3d-d p{margin:0;font-size:16.5px;color:#3B3358}.g3d-d .chk{margin-top:16px;padding-top:16px;border-top:1px solid var(--line);font-size:15.5px}.g3d-d .chk b{color:var(--v8)}
+.g3d-d.chg>*{animation:entre .3s var(--ease-out) both}.g3d-d.chg>:nth-child(2){animation-delay:.04s}.g3d-d.chg>:nth-child(3){animation-delay:.08s}
+.g3d-pas{grid-column:1/-1;display:flex;gap:4px;padding:8px;border-top:1px solid var(--line);background:#fff;overflow-x:auto;scrollbar-width:none}
+.g3d-pas button{flex:1 0 auto;min-height:44px;padding:0 11px;border:0;border-radius:9px;background:none;color:#4A4168;font:600 14px "Space Grotesk";cursor:pointer;white-space:nowrap}
+.g3d-pas button:focus-visible{outline-offset:-3px}
+.g3d-pas button.on{background:var(--v7);color:#fff}@media(hover:hover){.g3d-pas button:not(.on):hover{background:#EEE9F8}}
+.g3d-h{position:absolute;right:18px;top:16px;font-size:14px;color:#4A4168;margin:0;pointer-events:none}
+.g3d-h{transition:opacity .2s ease}.g3d.vu .g3d-h{opacity:0}
+.g3d.fixe{height:auto}.g3d.fixe .g3d-s{position:relative;top:0;height:640px}
+.g3d.sans .g3d-v{background:url(img/cap-groupe-lac.jpg) center/cover}.g3d.sans canvas,.g3d.sans .g3d-h{display:none}
+@media(max-width:760px){.g3d{margin-inline:-8px;height:620vh}.g3d-s{top:8px;height:calc(100svh - 16px);grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto auto}.g3d-v{grid-column:1;grid-row:1}.g3d-t{grid-row:2;padding:16px 18px 14px}.g3d-t h3{display:none}.g3d-d{min-height:206px}.g3d-d h4{font-size:22px;margin-bottom:6px}.g3d-d p{font-size:15.5px;line-height:1.5}.g3d-d .chk{margin-top:10px;padding-top:10px;font-size:14.5px}section.blk{margin-top:64px}.hero .pic{justify-self:start}.chip.a{left:-8px}.chip.b{right:-14px}.tl{margin-inline:-6px}.blk .g3[style*="1fr 1fr"]{grid-template-columns:1fr!important}.cat{grid-template-columns:1fr 1fr;gap:12px}}
+@media(prefers-reduced-motion:reduce){.g3d-d.chg>*,.panel.on{animation:none!important}}
+</style>
+<style id="theme">
+/* ===== Une palette par univers =====
+   moi : graphite et vert émeraude · IUT : bleu et vert du logo · Cap : violet et orange */
+:root{--oi:#2a1600;--st:#D3CAEE;--l2:#D4C8F1}
+body[data-t=moi],body[data-t=projets]{--v9:#121716;--v8:#1B2322;--v7:#2C3836;--v6:#0B7A5E;--v1:#E0F2EC;--or:#45C4A0;--or-d:#0A6650;--or-1:#E1F5EE;--oi:#04201A;--bg:#F4F7F6;--ink:#141A19;--mute:#55605D;--line:#DEE6E3;--st:#C5D0CD;--l2:#BFDDD3}
+body[data-t=ecole]{--v9:#04263C;--v8:#003D61;--v7:#005A8C;--v6:#0074AE;--v1:#E2F1FA;--or:#B8C800;--or-d:#5C6500;--or-1:#F4F7D2;--oi:#1C2100;--bg:#F3F8FB;--ink:#0D2231;--mute:#4A6070;--line:#D8E5ED;--st:#C6DEEC;--l2:#B9DBEE}
+.sktabs button.on,.itabs button.on,.fil button.on{background:var(--v7);border-color:var(--v7);color:#fff}
+/* bandeau École, comme les deux autres onglets */
+#p-ecole .phead{background:radial-gradient(620px 360px at 96% 0,color-mix(in srgb,var(--or) 34%,transparent),transparent 62%),linear-gradient(135deg,var(--v7),var(--v9));border-radius:24px;padding:clamp(28px,4vw,48px);color:#fff}
+#p-ecole .phead .kick{color:var(--or)}#p-ecole .phead p{color:var(--st)}#p-ecole .phead p b{color:#fff}#p-ecole .phead .lg{border:0;box-shadow:none;padding:20px 26px}
+/* photos : un site à la fois, rangées par thème */
+.cat{display:block}.cat .site{display:none}.cat .site.on{display:block;animation:entre .28s var(--ease-out)}
+.site>p{margin:0;font-size:17px;color:var(--mute);max-width:62ch}
+.lot{margin-top:34px}.lot h4{font-size:20px;letter-spacing:-.01em;margin:0 0 14px}
+.lot>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+.cat figcaption{font-size:14px;color:var(--ink);font-weight:500;line-height:1.4}
+@media(max-width:760px){.lot>div{grid-template-columns:1fr 1fr;gap:10px}.lot{margin-top:26px}}
+.gal{align-content:start}.crit{margin-top:22px}.crit dl{margin:0}.crit dt{font:600 15.5px "Space Grotesk";color:var(--v8)}.crit dd{margin:2px 0 12px;font-size:15.5px;color:var(--mute)}
+.quote p.pq{font:400 16.5px/1.65 Inter,sans-serif;color:var(--mute);margin-top:18px;max-width:68ch}
+.pgal img[src*="proj/"]{object-fit:contain;background:#fff;border:1px solid var(--line);padding:8px}.pgal img[src*="veilleuse-schema"]{background:#F5F4EF}.pc .im[style*="proj/"]{background-size:contain!important;background-repeat:no-repeat!important;background-color:#fff;border-bottom:1px solid var(--line)}
+.docb{display:flex;align-items:center;gap:16px;width:100%;text-align:left;margin:0 0 14px;padding:12px 16px;background:#fff;border:1px solid var(--line);border-radius:14px;cursor:pointer;font:inherit;color:inherit;transition:border-color 160ms ease,transform 160ms cubic-bezier(.23,1,.32,1)}.docb:active{transform:scale(.985)}.docb img{width:44px;height:60px;object-fit:cover;object-position:top;border:1px solid var(--line);border-radius:4px;flex:none}.docb span{flex:1;min-width:0}.docb b,.docb small{display:block}.docb small{font-size:14px;opacity:.75;margin-top:2px}.docb em{font-style:normal;font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:3px;flex:none}@media(hover:hover){.docb:hover{border-color:currentColor}}.docb:focus-visible,#dv button:focus-visible{outline:3px solid #45C4A0;outline-offset:2px}
+#dv{position:fixed;inset:0;z-index:95;background:#1B2322;display:none;flex-direction:column}#dv.on{display:flex}.dvh{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 20px;color:#fff}.dvh button{min-height:44px;padding:0 20px;border-radius:999px;border:0;background:#fff;color:#1B2322;font:600 15px Inter,sans-serif;cursor:pointer}.dvp{flex:1;overflow:auto;padding:4px 16px 40px;outline:0;overscroll-behavior:contain}.dvp img{display:block;width:min(100%,900px);height:auto;margin:0 auto 16px;background:#fff;border-radius:4px;min-height:200px}
+@media(max-width:560px){.docb{flex-wrap:wrap}.docb em{width:100%}}
+/* 3D en pleine largeur */
+body[data-t=entreprise] main{max-width:none}#p-entreprise>*:not(.g3d){max-width:1068px}
+.g3d{margin:28px calc(-1*clamp(18px,4vw,56px)) 0;height:700vh}.g3d-s{top:0;height:100vh;height:100dvh;border-radius:0;border:0;grid-template-columns:minmax(270px,27%) minmax(0,1fr)}
+.g3d-t{background:var(--v9)}.g3d-t h3{color:var(--st)}.g3d-d h4{color:#fff;font-size:clamp(27px,2.5vw,38px)}.g3d-d p{color:#E6E0F6}.g3d-d .chk{border-color:rgba(255,255,255,.18)}.g3d-d .chk b{color:var(--or)}
+.g3d-pas{justify-content:center;padding:10px;background:var(--v9);border-top:1px solid rgba(255,255,255,.14)}.g3d-pas button{color:#D9D1F0;flex:0 1 auto;padding:0 14px}.g3d-pas button.on{background:var(--or);color:var(--oi)}@media(hover:hover){.g3d-pas button:not(.on):hover{background:rgba(255,255,255,.12)}}
+.d3h{margin-top:88px}.d3h .ttl{font-size:clamp(32px,4vw,48px)}
+.d3a{display:grid;grid-template-columns:minmax(280px,38%) minmax(0,1fr);margin-top:18px;border-radius:24px;overflow:hidden;background:var(--v9);color:#fff;text-decoration:none}.d3a .tx{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:14px;padding:clamp(22px,3vw,38px)}.d3a b{font:700 clamp(25px,2.6vw,34px)/1.15 "Space Grotesk";letter-spacing:-.02em}.d3a .tx>span{color:var(--st)}.d3a em{font-style:normal;margin-top:6px}.d3a img{width:100%;height:100%;min-height:300px;object-fit:cover;transition:transform .5s cubic-bezier(.23,1,.32,1)}@media(hover:hover){.d3a:hover img{transform:scale(1.03)}}
+/* choix entreprise ou IUT */
+.choix{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0 0}.choix button{position:relative;height:clamp(230px,42vh,360px);padding:0;border:0;border-radius:24px;overflow:hidden;cursor:pointer;color:#fff;text-align:left;background:var(--v8);transition:height .3s cubic-bezier(.77,0,.175,1),transform .16s cubic-bezier(.23,1,.32,1)}.choix button:active{transform:scale(.985)}.choix img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.23,1,.32,1)}.choix button::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,16,15,.88),rgba(10,16,15,.12) 75%)}.choix span{position:absolute;z-index:1;left:26px;right:26px;bottom:22px}.choix b{display:block;font:700 clamp(24px,3vw,36px)/1.1 "Space Grotesk";letter-spacing:-.02em}.choix small{display:block;margin-top:6px;font-size:16px;color:#D5DEDB}
+.choix.fait button{height:130px}.choix.fait b{font-size:clamp(20px,2.2vw,26px)}.choix.fait button:not(.on) img{filter:grayscale(1);opacity:.6}.choix button.on{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--or)}.choix button:focus-visible{outline:3px solid var(--v6);outline-offset:8px}
+@media(hover:hover){.choix button:hover img{transform:scale(1.04)}}
+#pgt{margin:36px 0 18px;scroll-margin-top:20px}.pg{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}.pg[hidden],#pgt[hidden]{display:none}.pg.app{animation:entre .3s cubic-bezier(.23,1,.32,1)}
+@media(max-width:760px){.g3d{height:640vh}.g3d-s{top:0;height:100svh;grid-template-columns:minmax(0,1fr)}.g3d-pas{justify-content:flex-start}.g3d-pas button{flex:1 0 auto}.d3a{grid-template-columns:1fr}.d3a img{min-height:0;height:220px;order:-1}.choix{gap:10px}.choix button{border-radius:18px;height:200px}.choix span{left:16px;right:16px;bottom:14px}}
+@media(max-width:440px){.choix:not(.fait){grid-template-columns:1fr}.choix.fait button{height:96px}}
+@media(prefers-reduced-motion:reduce){.pg.app{animation:none}.choix button,.choix img,.d3a img{transition:none}}
 </style>
 <script>
-/* ===== Finition : effets d'interaction (désactivés si prefers-reduced-motion) ===== */
+/* ========== VUE ÉCLATÉE 3D ==========
+   PAS : les étapes (texte + caméra). PIECES : où va chaque pièce quand le groupe s'ouvre. */
 (()=>{
- // images hors écran d'accueil en lazy-loading (natif)
- $$('main img:not(.hero img):not(.chero>img)').forEach(i=>{i.loading='lazy';i.decoding='async'});
- const rp=document.createElement('div');rp.id='rp';rp.setAttribute('aria-hidden','true');document.body.prepend(rp);
- const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
- const pxEls=$$('.hero .pic img,.chero>img');
- let tick=false;
- const frame=()=>{
-  tick=false;
-  const h=document.documentElement,max=h.scrollHeight-innerHeight;
-  rp.style.setProperty('--p',max>0?clamp(scrollY/max,0,1).toFixed(4):0);
-  if(RM)return;
-  pxEls.forEach(el=>{const b=el.parentElement.getBoundingClientRect();if(!b.width||b.bottom<0||b.top>innerHeight)return;
-   const k=(b.top+b.height/2-innerHeight/2)/innerHeight;el.style.setProperty('--py',clamp(k*-34,-26,26).toFixed(1)+'px')});
- };
- const req=()=>{if(!tick){tick=true;requestAnimationFrame(frame)}};
- addEventListener('scroll',req,{passive:true});addEventListener('resize',req);addEventListener('hashchange',req);frame();
- if(RM)return;
+const sec=$('#vue3d'),cv=$('#c3d'),box=$('#d3d'),bar=$('#p3d');
+/* cam : cible x,y,z · distance · angle horizontal · angle vertical ; f : pièces mises en avant */
+const PAS=[
+ {n:'Le groupe',t:'Le groupe complet',p:'Quand le réseau électrique tombe, il démarre et prend le relais. Défile pour l\'ouvrir.',cam:[0,1.12,0,8.2,.56,.2],f:[]},
+ {n:'Capot',t:'Le capot insonorisé',p:'Il protège le groupe des intempéries et réduit le bruit du moteur.',cam:[0,1.65,0,9.0,.5,.17],f:['capot']},
+ {n:'Vue éclatée',t:'Toutes les pièces',p:'De gauche à droite : le radiateur, le moteur, puis l\'alternateur et son excitatrice. Tout est aligné sur le même arbre.',cam:[.78,.72,0,12.2,.16,.17],f:[]},
+ {n:'Moteur',t:'Le moteur diesel',p:'Il brûle le gazole et fait tourner l\'arbre à 1 500 tr/min. C\'est lui qui fournit l\'énergie mécanique.',c:'filtres, vidange, et tous les trois ans les organes internes.',cam:[-.35,1.05,0,5.4,.55,.24],f:['moteur','echap']},
+ {n:'Radiateur',t:'Le radiateur et son ventilateur',p:'Le liquide de refroidissement évacue la chaleur du moteur, le ventilateur pousse l\'air à travers le radiateur.',c:'niveau et appoint du liquide de refroidissement.',cam:[-2.75,.95,0,4.7,.78,.2],f:['radiateur']},
+ {n:'Alternateur',t:'L\'alternateur',p:'Le moteur entraîne le rotor, un électroaimant à 4 pôles. En tournant dans le stator, il crée une tension de 400 V à 50 Hz.',c:'alternateur et câbles de puissance.',cam:[2.05,.85,0,5.2,.5,.26],f:['rotor','stator']},
+ {n:'Excitatrice',t:'L\'excitatrice et ses diodes',p:'Ses 6 diodes tournantes redressent le courant qui aimante le rotor. Sans elles, pas de tension.',c:'diodes et varistance. À l\'aéroport de Nice, 2 des 6 diodes étaient détruites.',cam:[4.0,.85,0,3.1,1.02,.16],f:['excit']},
+ {n:'Batteries',t:'Les batteries',p:'Elles alimentent le démarreur qui lance le moteur. Une batterie faible, et le groupe ne part pas.',c:'batteries et chargeur, à chaque visite.',cam:[-.2,.35,1.5,4.3,.42,.36],f:['batt']},
+ {n:'Commande',t:'L\'automate et le disjoncteur',p:'L\'automate surveille le groupe et commande le démarrage. Le disjoncteur relie ensuite l\'alternateur à l\'installation.',c:'automate, armoire et alarmes.',cam:[2.0,1.95,.7,3.9,.5,.14],f:['coffret']},
+ {n:'En marche',t:'Le groupe en marche',p:'Tout est remonté, capot levé pour voir tourner le ventilateur : 1 500 tr/min, 50 Hz, 400 V. Le site est de nouveau alimenté.',cam:[0,1.65,0,8.8,.66,.17],f:[]}];
+const N=PAS.length,FIN=N-1;
+bar.innerHTML=PAS.map((s,i)=>`<button data-i="${i}">${s.n}</button>`).join('');
+let cur=-1;
+const texte=i=>{if(i===cur)return;const first=cur<0;cur=i;sec.classList.toggle('vu',i>0);const s=PAS[i];
+ box.innerHTML=`<h4>${s.t}</h4><p>${s.p}</p>${s.c?`<p class="chk"><b>Je contrôle :</b> ${s.c}</p>`:''}`;
+ if(!first){box.classList.remove('chg');void box.offsetWidth;box.classList.add('chg')}
+ bar.querySelectorAll('button').forEach((b,k)=>{b.classList.toggle('on',k===i);if(k===i){b.setAttribute('aria-current','step');bar.scrollTo({left:b.offsetLeft-bar.clientWidth/2+b.offsetWidth/2,behavior:RM?'auto':'smooth'})}else b.removeAttribute('aria-current')})};
+texte(0);
+let aller=i=>texte(i);
+bar.onclick=e=>{const b=e.target.closest('button');if(b)aller(+b.dataset.i)};
 
- // compteurs : chiffres clés sans attribut data-count (l'état final reste le texte d'origine)
- const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const b=e.target,{end,num,to}=b._c;let t0;
-  const f=ts=>{t0??=ts;const k=Math.min(1,(ts-t0)/1100);b.textContent=k<1?end.replace(num,fr(Math.round(to*(1-Math.pow(1-k,3))))):end;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}),{threshold:.6});
- $$('.kpi b:not([data-count])').forEach(b=>{const end=b.textContent,m=end.match(/^\d[\d\s  ]*/);if(!m||end.includes('·'))return;
-  const num=m[0].trim();b._c={end,num,to:+num.replace(/\D/g,'')};b.textContent=end.replace(num,'0');cio.observe(b)});
+const CDN='https://cdn.jsdelivr.net/npm/';
+let lance=false;
+const demarre=async()=>{if(lance)return;lance=true;
+ try{const [T,G,S]=await Promise.all([import(CDN+'three@0.188.0/build/three.module.js'),import(CDN+'gsap@3.15.1/index.js'),import(CDN+'gsap@3.15.1/ScrollTrigger.js')]);scene3d(T,G.gsap,S.ScrollTrigger)}
+ catch(e){console.warn('Vue 3D indisponible',e);sec.classList.add('sans','fixe')}};
+/* on ne charge la 3D que si on s'en approche */
+new IntersectionObserver((es,o)=>{if(es.some(e=>e.isIntersecting)){o.disconnect();demarre()}},{rootMargin:'1200px'}).observe(sec);
 
- // tilt des cartes + boutons magnétiques (souris uniquement)
- if(!matchMedia('(hover:hover) and (pointer:fine)').matches)return;
- const T='.lift,.pc,.xc,.vb,.yr,.kpi div,.cat figure',M='.btn,.soc a,.soc button,.next a';
- let ct=null,cm=null;
- const rel=(el,vars)=>{el.classList.remove('hot');vars.forEach(v=>el.style.removeProperty(v))};
- addEventListener('pointermove',e=>{
-  const t=e.target.closest?.(T),m=e.target.closest?.(M);
-  if(ct&&ct!==t)rel(ct,['--rx','--ry','--ty','--sx','--sy']);
-  if(cm&&cm!==m)rel(cm,['--mx','--my']);
-  ct=t;cm=m;
-  if(t){const r=t.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5,a=r.width>420?2.5:6;
-   t.classList.add('tilt','hot');
-   t.style.setProperty('--rx',(-y*a).toFixed(2)+'deg');t.style.setProperty('--ry',(x*a).toFixed(2)+'deg');
-   t.style.setProperty('--ty','-4px');t.style.setProperty('--sx',(-x*18).toFixed(1));t.style.setProperty('--sy',(y*10).toFixed(1))}
-  if(m){const r=m.getBoundingClientRect(),k=r.width>260?.05:.2;
-   m.classList.add('mag','hot');
-   m.style.setProperty('--mx',clamp((e.clientX-r.left-r.width/2)*k,-8,8).toFixed(1)+'px');
-   m.style.setProperty('--my',clamp((e.clientY-r.top-r.height/2)*k,-6,6).toFixed(1)+'px')}
- },{passive:true});
- document.addEventListener('pointerleave',()=>{if(ct)rel(ct,['--rx','--ry','--ty','--sx','--sy']);if(cm)rel(cm,['--mx','--my']);ct=cm=null});
+function scene3d(T,gsap,ST){
+ const R=new T.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
+ R.setPixelRatio(Math.min(devicePixelRatio,innerWidth<760?1.6:2));R.toneMapping=T.NeutralToneMapping;R.toneMappingExposure=1.02;R.shadowMap.enabled=true;
+ const sc=new T.Scene(),cam=new T.PerspectiveCamera(30,1,.1,60);
+ /* éclairage de studio : panneaux lumineux reflétés par le métal */
+ {const e=new T.Scene();e.background=new T.Color(0x8d86a3);const p=(w,h,x,y,z,i)=>{const m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:new T.Color(i,i,i*1.02),side:2}));m.position.set(x,y,z);m.lookAt(0,0,0);e.add(m)};
+  p(9,4,0,8,1,7);p(3,6,8,3,5,4);p(3,6,-8,3,4,3);p(8,2,0,2,-9,2);
+  const g=new T.PMREMGenerator(R);sc.environment=g.fromScene(e,.03).texture;sc.environmentIntensity=.62;g.dispose()}
+ const key=new T.DirectionalLight(0xfff4e6,2.1);key.position.set(3.5,7,5);key.castShadow=true;key.shadow.mapSize.set(1536,1536);key.shadow.radius=5;key.shadow.bias=-.0004;key.shadow.normalBias=.02;
+ Object.assign(key.shadow.camera,{left:-6,right:6,top:5,bottom:-5,near:1,far:18});sc.add(key,key.target);
+
+ /* matières */
+ const mt=(c,r=.5,m=0)=>new T.MeshStandardMaterial({color:c,roughness:r,metalness:m});
+ const M={violet:()=>mt(0x5f479e,.4,.08),jaune:()=>mt(0xd99a2b,.46,.12),noir:()=>mt(0x24222b,.55,.2),gris:()=>mt(0x7d7b88,.42,.6),acier:()=>mt(0xc3c2cc,.28,.9),cuivre:()=>mt(0xc56a35,.36,.7),fonte:()=>mt(0x4b4956,.6,.4),blanc:()=>mt(0xeeeaf4,.5),orange:()=>mt(0xf19914,.45),vert:()=>mt(0x4faf3f,.45),rouge:()=>mt(0xd63b3b,.45),bleu:()=>mt(0x2b4a8c,.45)};
+ /* formes */
+ const boite=(w,h,d,r=.03)=>{const a=w/2-r,b=h/2-r,s=new T.Shape();r=Math.min(r,w/2.1,h/2.1,d/2.1);const x=w/2-r,y=h/2-r;s.moveTo(-x,-h/2+r*0);s.lineTo(x,-h/2);s.lineTo(w/2,-y);s.lineTo(w/2,y);s.lineTo(x,h/2);s.lineTo(-x,h/2);s.lineTo(-w/2,y);s.lineTo(-w/2,-y);s.closePath();
+  const v=Math.min(r*.5,.02),g=new T.ExtrudeGeometry(s,{depth:d-2*v,bevelEnabled:true,bevelThickness:v,bevelSize:v,bevelOffset:-v,bevelSegments:2,steps:1});g.translate(0,0,-(d-2*v)/2);return g};
+ const cyl=(r,l,s=36,r2=r)=>new T.CylinderGeometry(r2,r,l,s).rotateZ(-Math.PI/2);         /* axe X */
+ const anneau=(re,ri,l,s=56)=>{const q=[[ri,-l/2],[re-.015,-l/2],[re,-l/2+.015],[re,l/2-.015],[re-.015,l/2],[ri,l/2],[ri,-l/2]].map(p=>new T.Vector2(...p));return new T.LatheGeometry(q,s).rotateZ(-Math.PI/2)};
+ const tuyau=(pts,r)=>new T.TubeGeometry(new T.CatmullRomCurve3(pts.map(p=>new T.Vector3(...p))),48,r,14);
+ const P={};
+ const piece=n=>{const g=new T.Group();g.userData.m={};sc.add(g);P[n]=g;
+  return (geo,mat,x=0,y=0,z=0,parent=g)=>{const m=g.userData.m[mat]||(g.userData.m[mat]=M[mat]()),o=new T.Mesh(geo,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;parent.add(o);return o}};
+ const serie=(add,geo,mat,n,fn)=>{const base=add(new T.BufferGeometry(),mat),m=base.material;const par=base.parent;par.remove(base);const I=new T.InstancedMesh(geo,m,n),o=new T.Object3D();for(let i=0;i<n;i++){o.position.set(0,0,0);o.rotation.set(0,0,0);o.scale.set(1,1,1);fn(o,i);o.updateMatrix();I.setMatrixAt(i,o.matrix)}I.castShadow=I.receiveShadow=true;par.add(I);return I};
+
+ /* châssis réservoir */
+ {const a=piece('chassis');for(const z of[-.62,.62]){a(boite(4.5,.3,.1),'noir',0,.17,z)}a(boite(3.0,.24,1.12),'fonte',-.2,.16,0);for(const x of[-2.1,-1.2,.5,1.4,2.1])a(boite(.12,.26,1.2),'noir',x,.17,0);a(cyl(.05,.04),'orange',-1.55,.31,.4).rotation.z=Math.PI/2;
+  for(const x of[-1.0,.25,.75,1.3])for(const z of[-.36,.36])a(boite(.16,.1,.14),'gris',x,.35,z)}
+ /* moteur en V */
+ const Y=.92;
+ {const a=piece('moteur');a(boite(1.62,.46,.56,.05),'jaune',-.36,Y-.05,0);a(boite(1.45,.22,.42,.05),'noir',-.36,Y-.37,0);
+  a(cyl(.4,.14),'jaune',.5,Y,0);a(cyl(.36,.06),'fonte',.6,Y,0);
+  for(const s of[1,-1]){const g=new T.Group();g.position.set(-.36,Y+.12,0);g.rotation.x=s*.62;P.moteur.add(g);a(boite(1.55,.34,.3,.03),'jaune',0,.2,0,g);
+   for(let i=0;i<6;i++){a(boite(.215,.12,.25,.03),'jaune',-.645+i*.258,.43,0,g);a(cyl(.018,.03,8),'acier',-.645+i*.258,.5,0,g).rotation.z=Math.PI/2}
+   a(cyl(.052,1.5),'fonte',0,.3,s*.2,g);
+   for(let i=0;i<6;i++){const t=a(new T.CylinderGeometry(.034,.034,.12,12),'fonte',-.645+i*.258,.3,s*.15,g);t.rotation.x=Math.PI/2}}
+  a(cyl(.085,1.35),'acier',-.36,Y+.4,0);
+  for(const z of[.17,-.17]){a(new T.TorusGeometry(.1,.055,16,32),'fonte',.4,Y+.62,z).rotation.y=0;a(cyl(.06,.2),'acier',.5,Y+.62,z)}
+  for(let i=0;i<3;i++){const f=a(new T.CylinderGeometry(.068,.068,.27,28),'blanc',-.75+i*.18,Y-.16,.4);a(new T.CylinderGeometry(.072,.072,.04,28),'noir',-.75+i*.18,Y-.01,.4)}
+  a(cyl(.07,.34),'gris',.24,Y-.2,.36);a(cyl(.045,.14),'acier',.44,Y-.2,.36);
+  a(cyl(.17,.05),'noir',-1.21,Y-.1,0);a(cyl(.1,.05),'noir',-1.21,Y+.2,.12);a(cyl(.04,.16),'acier',-1.26,Y-.1,0)}
+ /* échappement */
+ {const a=piece('echap');a(tuyau([[.42,Y+.72,0],[.42,Y+.86,0],[.3,Y+.9,0],[.1,Y+.9,0]],.06),'acier');a(cyl(.13,.95),'acier',-.35,Y+.9,0);a(cyl(.135,.03),'gris',-.8,Y+.9,0);a(cyl(.135,.03),'gris',.1,Y+.9,0);a(tuyau([[-.82,Y+.9,0],[-1.0,Y+.9,0],[-1.08,Y+.94,0]],.055),'acier')}
+ /* radiateur */
+ let vent;
+ {const a=piece('radiateur');const x=-1.92;a(boite(.2,.1,1.16),'noir',x,Y+.55,0);a(boite(.2,.1,1.16),'noir',x,Y-.55,0);for(const z of[-.55,.55])a(boite(.2,1.05,.08),'noir',x,Y,z);a(boite(.1,1.02,1.04,.01),'gris',x-.02,Y,0);
+  serie(a,new T.BoxGeometry(.13,1.0,.008),'acier',46,(o,i)=>o.position.set(x-.02,Y,-.51+i*.0227));serie(a,new T.BoxGeometry(.12,.012,1.02),'gris',12,(o,i)=>o.position.set(x-.02,Y-.48+i*.087,0));
+  a(anneau(.5,.47,.14),'noir',x+.2,Y,0);
+  vent=new T.Group();vent.position.set(x+.22,Y,0);P.radiateur.add(vent);a(cyl(.1,.09),'orange',0,0,0,vent);
+  for(let i=0;i<8;i++){const p=new T.Group();p.rotation.x=i*Math.PI/4;vent.add(p);const b=a(boite(.018,.35,.16,.008),'orange',0,.27,0,p);b.rotation.y=.55}
+  a(tuyau([[x+.05,Y+.45,.3],[x+.3,Y+.5,.3],[x+.5,Y+.42,.22]],.042),'noir');a(tuyau([[x+.05,Y-.42,-.3],[x+.3,Y-.45,-.3],[x+.5,Y-.36,-.2]],.042),'noir')}
+ /* rotor à 4 pôles */
+ const XA=1.14;
+ {const a=piece('rotor');P.rotor.position.set(XA,Y,0);a(cyl(.065,1.3),'acier');a(cyl(.12,.8),'gris');
+  for(let i=0;i<4;i++){const g=new T.Group();g.rotation.x=i*Math.PI/2+Math.PI/4;P.rotor.add(g);a(boite(.62,.17,.2,.02),'fonte',0,.18,0,g);a(boite(.72,.045,.3,.02),'fonte',0,.29,0,g);a(boite(.72,.11,.3,.04),'cuivre',0,.2,0,g)}
+  a(cyl(.2,.05),'acier',-.55,0,0)}
+ /* stator */
+ {const a=piece('stator');P.stator.position.set(XA,Y,0);a(anneau(.5,.4,.96),'violet');a(anneau(.402,.345,.7),'fonte');for(const s of[-1,1]){a(anneau(.53,.42,.05),'violet',s*.48);const t=a(new T.TorusGeometry(.375,.045,14,56),'cuivre',s*.4);t.rotation.y=Math.PI/2}
+  serie(a,new T.BoxGeometry(.84,.035,.014),'violet',30,(o,i)=>{const t=i/30*Math.PI*2;if(Math.abs(Math.cos(t)+1)<.12||Math.cos(t)>.82){o.scale.setScalar(.001)}o.position.set(0,Math.cos(t)*.51,Math.sin(t)*.51);o.rotation.x=t});
+  serie(a,new T.BoxGeometry(.7,.03,.022),'noir',36,(o,i)=>{const t=i/36*Math.PI*2;o.position.set(0,Math.cos(t)*.35,Math.sin(t)*.35);o.rotation.x=t});
+  for(const z of[-.36,.36])a(boite(.8,.12,.14),'violet',0,-.47,z);a(boite(.56,.2,.5),'violet',0,.57,0)}
+ /* excitatrice et pont de diodes tournantes */
+ let exr;
+ {const a=piece('excit');P.excit.position.set(XA+.66,Y,0);a(anneau(.33,.27,.2),'violet',-.05);a(anneau(.27,.215,.14),'cuivre',-.05);
+  exr=new T.Group();P.excit.add(exr);a(cyl(.05,.4),'acier',0,0,0,exr);a(cyl(.2,.12),'fonte',-.06,0,0,exr);a(cyl(.22,.022,48),'acier',.12,0,0,exr);a(cyl(.075,.05),'noir',.15,0,0,exr);
+  for(let i=0;i<6;i++){const t=i*Math.PI/3;const y=Math.cos(t)*.15,z=Math.sin(t)*.15;a(cyl(.034,.03,6),'acier',.145,y,z,exr);a(cyl(.026,.06,20),i%2?'rouge':'noir',.185,y,z,exr);a(cyl(.01,.05,10),'cuivre',.235,y,z,exr)}
+  a(cyl(.04,.03,24),'bleu',.19,0,0,exr)}
+ /* batteries */
+ {const a=piece('batt');for(const x of[-.72,-.3]){a(boite(.36,.27,.2,.02),'noir',x,.47,.6);a(boite(.37,.05,.21,.015),'fonte',x,.62,.6);a(new T.CylinderGeometry(.024,.024,.05,16),'rouge',x-.11,.665,.6);a(new T.CylinderGeometry(.024,.024,.05,16),'bleu',x+.11,.665,.6)}
+  a(tuyau([[-.61,.68,.6],[-.51,.76,.6],[-.41,.68,.6]],.014),'rouge');a(tuyau([[-.19,.68,.6],[-.08,.74,.6],[.05,.7,.56]],.014),'noir')}
+ /* coffret : automate et disjoncteur */
+ {const a=piece('coffret');const x=1.2,y=1.62,z=.3;a(boite(.86,.62,.24),'blanc',x,y,z);a(boite(.8,.56,.02,.01),'violet',x,y,z+.125);a(boite(.32,.2,.03,.01),'noir',x-.18,y+.12,z+.14);
+  const ec=new T.Mesh(new T.PlaneGeometry(.27,.15),new T.MeshBasicMaterial({color:0x9fd8a0}));ec.position.set(x-.18,y+.12,z+.158);P.coffret.add(ec);
+  ['vert','orange','rouge'].forEach((c,i)=>{const o=a(new T.CylinderGeometry(.026,.026,.03,20),c,x-.28+i*.1,y-.1,z+.145);o.rotation.x=Math.PI/2});
+  a(boite(.2,.36,.06,.01),'noir',x+.22,y,z+.15);a(boite(.05,.14,.07,.01),'orange',x+.22,y+.03,z+.19);
+  const au=a(new T.CylinderGeometry(.045,.045,.05,24),'rouge',x-.18,y-.2,z+.15);au.rotation.x=Math.PI/2}
+ /* capot */
+ {const a=piece('capot');const L=4.5,H=1.86,D=1.42,y0=.32,yc=y0+H/2;
+  for(const s of[1,-1]){a(boite(L,H,.04,.02),'violet',0,yc,s*D/2);
+   for(const x of[-1.18,-.02,1.14]){a(boite(1.08,1.56,.03,.02),'violet',x,yc-.02,s*(D/2+.028));a(boite(.05,.2,.03,.01),'noir',x+.44,yc,s*(D/2+.055))}
+   serie(a,new T.BoxGeometry(.72,.022,.03),'noir',9,(o,i)=>{o.position.set(-1.18,.62+i*.06,s*(D/2+.045));o.rotation.x=s*.4});
+   a(boite(L,.07,.03,.01),'orange',0,y0+.035,s*(D/2+.03))}
+  for(const s of[1,-1])a(boite(.04,H,D,.02),'violet',s*L/2,yc,0);
+  serie(a,new T.BoxGeometry(.03,.03,1.0),'noir',16,(o,i)=>o.position.set(-L/2-.03,.75+i*.075,0));
+  a(boite(L+.08,.07,D+.08,.02),'violet',0,y0+H+.02,0);a(new T.CylinderGeometry(.07,.07,.2,28),'acier',-1.08,y0+H+.14,0);
+  /* logo */
+  const im=new Image();im.onload=()=>{const c=document.createElement('canvas');c.width=1024;c.height=336;c.getContext('2d').drawImage(im,0,0,1024,336);const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;
+   for(const s of[1,-1]){const p=new T.Mesh(new T.PlaneGeometry(.86,.282),new T.MeshStandardMaterial({map:t,transparent:true,roughness:.5,polygonOffset:true,polygonOffsetFactor:-2}));p.position.set(-.02,yc+.32,s*(D/2+.05));if(s<0)p.rotation.y=Math.PI;P.capot.userData.logo=p.material;P.capot.add(p);(P.capot.userData.logos??=[]).push(p.material)}sale=true};
+  im.src='data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4NCjwhLS0gR2VuZXJhdG9yOiBBZG9iZSBJbGx1c3RyYXRvciAxNy4wLjAsIFNWRyBFeHBvcnQgUGx1Zy1JbiAuIFNWRyBWZXJzaW9uOiA2LjAwIEJ1aWxkIDApICAtLT4NCjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+DQo8c3ZnIHZlcnNpb249IjEuMSIgaWQ9IkNhbHF1ZV8xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4PSIwcHgiIHk9IjBweCINCgkgd2lkdGg9IjQxMXB4IiBoZWlnaHQ9IjEzNXB4IiB2aWV3Qm94PSIwIDAgNDExIDEzNSIgZW5hYmxlLWJhY2tncm91bmQ9Im5ldyAwIDAgNDExIDEzNSIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSI+DQo8cGF0aCBmaWxsPSIjZmZmZmZmIiBkPSJNMTIxLjEyNiw3Mi4zNjFjLTcuNTE0LDAtMTQuNDctMC4zOTEtMjAuNjEzLTEuNDQzYy02LjEzOC0xLjA0OC0xMS40NzEtMi43NTUtMTUuNzI2LTUuNDINCgljLTIuODMtMS43NzItNS4xODQtMy45ODEtNi45My02LjY5MmMtMi4zMzQtMy42MDQtMy41ODItOC4wOTktMy41ODItMTMuNTQzVjMxLjQ3M2MwLTUuNTAxLDEuMjQ4LTEwLjAwNywzLjU4Mi0xMy42MjENCgljMi4zMzYtMy42MDQsNS43MzgtNi4zMDMsOS45MjctOC4yNjRjOC4zOTktMy45MzIsMTkuOTkxLTUuMDUxLDMzLjM0Mi01LjA1N2gyNC44NTh2MC4wMTJjNi4xNjYsMC4xMjEsMTAuNjg1LDEuMjEzLDE0LjgzNSwzLjIyNw0KCWM0LjMzMiwyLjExNiw4LjI1NCw1LjIwMiwxMy4zOTYsOS4yMTVsMC43MywwLjU3OGwtOC41NDYsOC41NDZsLTAuNTcyLTAuNDQ4Yy0zLjc5Ny0yLjk1OS03LjA5OS01LjY4Ni0xMC40MjUtNy42NTMNCgljLTMuMzI2LTEuOTYxLTYuNjU1LTMuMTY1LTEwLjYyNC0zLjE2NWgtMjcuOTA2Yy00LjU2MywwLTguNzIxLDAuMjI0LTEyLjMxMywwLjg4NWMtMy42MDQsMC42NTEtNi42MTUsMS43MTktOC45MzMsMy4zOA0KCWMtMS41NTYsMS4xMDEtMi43OTgsMi40NTEtMy43MzEsNC4xMzhjLTEuMjM4LDIuMjQ1LTEuOTM1LDUuMTEyLTEuOTM5LDguNzg0djEyLjU5MWMwLjAwNCwzLjY3MiwwLjcwMSw2LjU0NywxLjkzOSw4LjgxDQoJYzEuMjQ4LDIuMjU5LDMuMDUsMy45MjgsNS4zODQsNS4xOTRjNC42NTIsMi41MjUsMTEuNDg3LDMuMzE0LDE5LjU5MywzLjMwNWg0MC4xOTl2MTAuNDMzSDEyMS4xMjYiLz4NCjxwYXRoIGZpbGw9IiNmZmZmZmYiIGQ9Ik0yNzkuMTk4LDE1LjMwNWMtMS42MTQtMi4zMDQtMy43ODktNC4xNDItNi40MTUtNS41NzFjLTMuOTM3LTIuMTU0LTguODg3LTMuNDQ2LTE0LjY0NS00LjIxDQoJYy01Ljc0NC0wLjc2Ni0xMi4zMDctMC45OTQtMTkuNDc4LTAuOTk0aC0zMC44MzZWMTQuOTloMjkuNTVjMTAuNDY5LTAuMDA0LDE3Ljk4MSwwLjM5MSwyMi42OTMsMi4xMQ0KCWMyLjM2LDAuODYzLDMuOTkzLDIuMDEzLDUuMDY5LDMuNTc4YzEuMDcyLDEuNTYyLDEuNjI3LDMuNTk2LDEuNjI3LDYuMzM1bDAuMDE0LDkuNDI3bC0wLjAxNCwxNy4wOTgNCgljMCwwLjkwNS0wLjEzOSwxLjY4MS0wLjQwMSwyLjM2MmMtMC40NzQsMS4xODUtMS4zMjYsMi4xMjMtMi43ODgsMi45MzdjLTIuMTg3LDEuMjA5LTUuNzA2LDIuMDEtMTAuNzEzLDIuNDY5DQoJYy01LjAwNSwwLjQ1OC0xMS40ODksMC42MDEtMTkuNjA3LDAuNjAxaC0yMC40NDZjLTQuNjgyLDAtOC4zNDctMC4xODEtMTEuMjAzLTAuNTZjLTIuMTM4LTAuMjc2LTMuODAzLTAuNjY1LTUuMDk5LTEuMTU1DQoJYy0wLjk2My0wLjM2My0xLjcxNS0wLjc4NC0yLjI5OC0xLjI1MmMtMC44NjEtMC42ODctMS4zNzktMS40ODMtMS43MTUtMi40ODNjLTAuMzI2LTEtMC40NTctMi4yMjEtMC40NTctMy42NjJ2LTIuNzQ1DQoJYzAtMS45MDUsMC4yOC0zLjM2NCwwLjg4My00LjQ4MWMwLjQ1Ny0wLjgzLDEuMDk2LTEuNTEsMi4wNDYtMi4wOWMxLjQxNS0wLjg2NywzLjU0NS0xLjQ4NCw2LjU2OS0xLjg2OA0KCWMzLjAyMS0wLjM2OSw2LjkxOS0wLjUyNCwxMS44Ny0wLjUyNGgzNy45MTVWMzAuNzAzaC0zNy4yOThjLTExLjkxOCwwLjAwNi0yMS4xOSwwLjQwOS0yNy42NDQsMi42ODMNCgljLTMuMjIzLDEuMTUzLTUuNzY2LDIuNzk0LTcuNDksNS4xNDJjLTEuNzI1LDIuMzUtMi41OCw1LjM2MS0yLjU3OCw5LjA4djUuMDgzYzAsMy4wNCwwLjM1Myw1LjgwNywxLjIxOCw4LjI3NA0KCWMwLjY1MSwxLjg0MiwxLjYxMiwzLjUxMywyLjkzNSw0Ljk2OWMxLjk5MSwyLjE4MSw0Ljc3MywzLjgzNyw4LjQ5OCw0Ljk0OGMzLjcyOSwxLjEwMiw4LjQwNywxLjY2NSwxNC4yNzQsMS42NjVoNDcuNDU1DQoJYzEwLjU3LTAuMDAyLDE4LjQwOC0xLjM5OSwyMy43MTUtNC4wMDdjMi42NDctMS4zMTQsNC42NzgtMi45NDUsNi4wNDUtNC44NzhjMS4zNjItMS45MjMsMi4wNC00LjE3LDIuMDMtNi41NzdWMjcuMTEyDQoJQzI4Mi40OTMsMjIuMjg4LDI4MS4zNTYsMTguMzg4LDI3OS4xOTgsMTUuMzA1Ii8+DQo8cGF0aCBmaWxsPSIjZmZmZmZmIiBkPSJNMzYxLjM0Nyw0LjUzN2M3LjE4NCwwLDEzLjc3MywwLjM5MywxOS41NjksMS40NjVjNS43ODUsMS4wNzIsMTAuNzkxLDIuODI0LDE0Ljc0OCw1LjU4OQ0KCWMyLjY1LDEuODQsNC44MjUsNC4xNCw2LjQzNCw2Ljk1NmMyLjE1MywzLjc0NSwzLjI5MSw4LjQwMSwzLjI5MSwxNC4wODF2MTAuOTgzYzAsNS44OTItMC44MjIsMTAuNzY5LTIuODI0LDE0Ljc2DQoJYy0xLjk5NCwzLjk4Ny01LjE5Miw3LjA0NC05Ljc1Myw5LjIwN2MtMy4wMzgsMS40NDctNi42ODIsMi41MjctMTEuMDE5LDMuMjg3Yy01Ljc3NSwxLjAwOC0xMi43ODcsMS40NTUtMjEuMjYsMS40NTVoLTIuNzIxDQoJYy02Ljc1LDAuMDEyLTExLjU1MS0xLjA1NC0xNS45MzctMy4xNjhjLTQuMzkyLTIuMTA3LTguMzM5LTUuMjE3LTEzLjUzNy05LjI3NmwtMC43NC0wLjU4bDguNTUyLTguNTVsMC41NzQsMC40NQ0KCWMzLjgwNSwyLjk2Myw3LjExMSw1LjY3OCwxMC40NDcsNy42MDljMy4zMywxLjk0Nyw2LjY1MywzLjEyMiwxMC42NDIsMy4xMzJoMy44NThjNS4zODQsMCw5Ljk5Ny0wLjIxOSwxMy44MDMtMC44NjINCgljMy44MzItMC42MzcsNi44MzUtMS42OTMsOS4wNTYtMy4zMDRjMS40NzUtMS4wNzgsMi42MTgtMi4zOTIsMy40NjctNC4wNTljMS4xMjEtMi4yMTEsMS43MDktNS4wNTksMS43MDktOC43MDdWMzIuNzU1DQoJYzAtMy40NjctMC4zODctNi4zNzUtMS40MDktOC43MTVjLTEuMDI0LTIuMzQtMi42MzItNC4xNjgtNS4yMjItNS41OTdjLTEuNzIzLTAuOTUxLTMuODkyLTEuNzA1LTYuNjA3LTIuMjU2DQoJYy0zLjYtMC43NDQtOC4xNDctMS4xMTMtMTMuODE5LTEuMTEzaC0yMC41NzdjLTcuNzY4LDAtMTMuNDkyLDAuOTY5LTE3LjU2OCwyLjcyNWMtNC4wNjksMS43NTktNi40OTgsNC4yNjEtNy44NTEsNy41MTYNCgljLTAuODk3LDIuMTY5LTEuMzE0LDQuNzAxLTEuMzE0LDcuNTY3djUzLjcwMWMwLDQuMTk4LTEuNzU0LDcuOTgtNC44OTgsMTEuNzY5Yy0zLjE1LDMuNzg1LTcuNjk1LDcuNjQzLTEzLjQ1NCwxMi4xMjJsLTYuMzA5LDQuODk2DQoJbC04Ljc3Ni04Ljc3Mmw2LjE1OC00Ljc5NWMyLjg3Mi0yLjIyNyw1LjM0OS00LjEwNiw3LjI5NC01Ljg4M2MxLjk0NS0xLjc4NCwzLjMzOC0zLjQ1MSw0LjE0Mi01LjI4Mw0KCWMwLjU0LTEuMjMyLDAuODE4LTIuNTMsMC44MTgtNC4wNTVWMzIuNTA3YzAtOC40MDEsMy43MDktMTUuNDUsOS42NzctMjAuMzMxYzUuOTU2LTQuODgyLDE0LjE0My03LjYzOSwyMy4xNjMtNy42MzlIMzYxLjM0NyIvPg0KPHBhdGggZmlsbD0iI2ZmZmZmZiIgZD0iTTE5LjUxOSwxMjEuNTgydjIuNDQxYzAsMy45ODEtMS4zMSw0LjgwMy03LjU0Miw0LjgwM2MtNS41ODMsMC03LjY4OS0wLjc0NC03LjY4OS01LjMwM3YtMy4wODYNCgljMC00LjQ4NywyLjI4Ni01LjI2OSw3LjY4OS01LjI2OWM0LjI3NywwLDcuNjI5LTAuMTY3LDcuNTIyLDQuMTU4aC0zLjMzOGMwLTEuOTc3LTEuMjYtMS45NTUtNC4xODQtMS45NTUNCgljLTMuOTEsMC00LjI4NywwLjQ2Ni00LjMyOCwzLjA2NnYzLjA4NmMwLjA0MiwyLjgxNiwwLjYwNywzLjEwMiw0LjMyOCwzLjEwMmMzLjIwNSwwLDQuMTg0LTAuMDU5LDQuMTg0LTIuNjAydi0wLjQ4MmgtNC40MDR2LTEuOTU5DQoJSDE5LjUxOSIvPg0KPHBvbHlsaW5lIGZpbGw9IiNmZmZmZmYiIHBvaW50cz0iMzYuNzcyLDEyMC44MjYgNDQuOTYxLDEyMC44MjYgNDQuOTYxLDEyMi45NDggMzYuNzcyLDEyMi45NDggMzYuNzcyLDEyNi41MSA0NS40NzEsMTI2LjUxIA0KCTQ1LjQ3MSwxMjguNzIzIDMzLjQxLDEyOC43MjMgMzMuNDEsMTE1LjI3MSA0NS40MDUsMTE1LjI3MSA0NS40MDUsMTE3LjQ2OCAzNi43NzIsMTE3LjQ2OCAzNi43NzIsMTIwLjgyNiAiLz4NCjxwb2x5bGluZSBmaWxsPSIjZmZmZmZmIiBwb2ludHM9IjcyLjU5NSwxMTUuMjcxIDc1Ljk1MSwxMTUuMjcxIDc1Ljk1MSwxMjguNzIzIDcwLjM3MiwxMjguNzIzIDYyLjkzNiwxMTcuNDY4IDYyLjgxNywxMTcuNDY4IA0KCTYzLjA5OCwxMjguNzIzIDU5Ljc0NiwxMjguNzIzIDU5Ljc0NiwxMTUuMjcxIDY1LjI4OSwxMTUuMjcxIDcyLjc3NiwxMjYuNTEgNzIuODY3LDEyNi41MSA3Mi41OTUsMTE1LjI3MSAiLz4NCjxwb2x5bGluZSBmaWxsPSIjZmZmZmZmIiBwb2ludHM9IjkzLjgwNywxMjAuODI2IDEwMS45OTgsMTIwLjgyNiAxMDEuOTk4LDEyMi45NDggOTMuODA3LDEyMi45NDggOTMuODA3LDEyNi41MSAxMDIuNTEsMTI2LjUxIA0KCTEwMi41MSwxMjguNzIzIDkwLjQ0NywxMjguNzIzIDkwLjQ0NywxMTUuMjcxIDEwMi40MzYsMTE1LjI3MSAxMDIuNDM2LDExNy40NjggOTMuODA3LDExNy40NjggOTMuODA3LDEyMC44MjYgIi8+DQo8cGF0aCBmaWxsPSIjZmZmZmZmIiBkPSJNMTIwLjAyNCwxMjQuMjczdjQuNDQ5aC0zLjM2MnYtMTMuNDUyaDguOTMzYzMuODI0LDAuMDcxLDUuMjkzLDAuOTgyLDUuMjkzLDQuMDM5DQoJYzAsMS45ODctMC4xMzksMy40NDEtMy4wOTYsMy43ODV2MC4wNjdjMi4zNzgsMC4xNjMsMi45NTcsMS4xNTMsMi45NTcsMy4wNDh2Mi41MTNoLTMuMzU0di0yLjUxM2MwLTEuMTI3LTAuNjEzLTEuOTE5LTIuMjIxLTEuOTM3DQoJSDEyMC4wMjQgTTEyNC40NDYsMTIyLjA2NmMyLjQ3OSwwLDMuMDg0LTAuMzc5LDMuMDg0LTIuMzQyYzAtMS45MDktMC40NDMtMi4yNTYtMi44NDYtMi4yNTZoLTQuNjZ2NC41OThIMTI0LjQ0NnoiLz4NCjxwYXRoIGZpbGw9IiNmZmZmZmYiIGQ9Ik0xNDguMjM0LDEyNi4xNzdsLTEuMDkyLDIuNTQ2aC0zLjQ3MWw1LjgwMy0xMy40NTJoNC45NTJsNS45MTgsMTMuNDUyaC0zLjQxMmwtMS4xNDMtMi41NDZIMTQ4LjIzNA0KCSBNMTUyLjA0MywxMTcuMjQyaC0wLjA1MmwtMi45ODMsNi45NzhoNi4wMzNMMTUyLjA0MywxMTcuMjQyeiIvPg0KPHBvbHlsaW5lIGZpbGw9IiNmZmZmZmYiIHBvaW50cz0iMTc5LjAyNywxMjguNzIzIDE3NS42NjYsMTI4LjcyMyAxNzUuNjY2LDExNy40NjggMTcwLjUzNiwxMTcuNDY4IDE3MC41MzYsMTE1LjI3MSANCgkxODQuMTUzLDExNS4yNzEgMTg0LjE1MywxMTcuNDY4IDE3OS4wMjcsMTE3LjQ2OCAxNzkuMDI3LDEyOC43MjMgIi8+DQo8cG9seWxpbmUgZmlsbD0iI2ZmZmZmZiIgcG9pbnRzPSIyMDAuNDk5LDEyMC44MjYgMjA4LjY4NSwxMjAuODI2IDIwOC42ODUsMTIyLjk0OCAyMDAuNDk5LDEyMi45NDggMjAwLjQ5OSwxMjYuNTEgMjA5LjE5OSwxMjYuNTEgDQoJMjA5LjE5OSwxMjguNzIzIDE5Ny4xMzgsMTI4LjcyMyAxOTcuMTM4LDExNS4yNzEgMjA5LjEzNiwxMTUuMjcxIDIwOS4xMzYsMTE3LjQ2OCAyMDAuNDk5LDExNy40NjggMjAwLjQ5OSwxMjAuODI2ICIvPg0KPHBhdGggZmlsbD0iI2ZmZmZmZiIgZD0iTTIzNy45OTcsMTE1LjI3MXY5LjU1NmMwLDMuNzQ5LTMuMDU0LDMuOTk5LTcuMjk0LDMuOTk5Yy00LjEwOCwwLTcuMjU2LTAuMjI4LTcuMjU2LTMuOTk5di05LjU1NmgzLjM1OA0KCXY5LjU1NmMwLDEuMzgzLDAuNjU1LDEuNzk4LDMuODk4LDEuNzk4YzMuMTAyLDAsMy45NDItMC4zNDUsMy45NDItMS43OTh2LTkuNTU2SDIzNy45OTciLz4NCjxwYXRoIGZpbGw9IiNmZmZmZmYiIGQ9Ik0yNTUuOTUyLDEyNC4yNzN2NC40NDloLTMuMzU4di0xMy40NTJoOC45MzdjMy44MTksMC4wNzEsNS4yODksMC45ODIsNS4yODksNC4wMzkNCgljMCwxLjk4Ny0wLjE0MywzLjQ0MS0zLjA5OCwzLjc4NXYwLjA2N2MyLjM4LDAuMTYzLDIuOTU1LDEuMTUzLDIuOTU1LDMuMDQ4djIuNTEzaC0zLjM1di0yLjUxM2MwLTEuMTI3LTAuNjA5LTEuOTE5LTIuMjE5LTEuOTM3DQoJSDI1NS45NTIgTTI2MC4zODgsMTIyLjA2NmMyLjQ2OSwwLDMuMDc2LTAuMzc5LDMuMDc2LTIuMzQyYzAtMS45MDktMC40NDEtMi4yNTYtMi44NDQtMi4yNTZoLTQuNjY4djQuNTk4SDI2MC4zODh6Ii8+DQo8L3N2Zz4NCg=='}
+
+ /* sol qui reçoit l'ombre */
+ const sol=new T.Mesh(new T.PlaneGeometry(40,40),new T.ShadowMaterial({color:0x2a1a55,opacity:.2}));sol.rotation.x=-Math.PI/2;sol.receiveShadow=true;sc.add(sol);
+
+ /* déplacement de chaque pièce, groupe ouvert */
+ const EX={chassis:[0,-.75,0],moteur:[0,.12,0],echap:[0,.62,0],radiateur:[-1.05,.05,0],rotor:[.72,-.05,0],stator:[1.72,-.05,0],excit:[2.35,-.05,0],batt:[.1,-.3,.95],coffret:[1.0,.62,.5]};
+ const noms=Object.keys(P),base={};noms.forEach(n=>base[n]=P[n].position.clone());
+ noms.forEach(n=>Object.values(P[n].userData.m).forEach(m=>m.userData.c=m.color.clone()));
+ const voile=new T.Color(0xd9d2e8);
+ const S={ouv:0,cap:0,tour:0,x:0,y:0,z:0,d:0,a:0,v:0};noms.forEach(n=>S['f_'+n]=0);
+ const met=i=>{const c=PAS[i].cam,o={x:c[0],y:c[1],z:c[2],d:c[3],a:c[4],v:c[5],ouv:i>1&&i<FIN?1:0,cap:i===0?0:i===1||i===FIN?.5:1,tour:i===FIN?1:0};noms.forEach(n=>o['f_'+n]=PAS[i].f.length&&!PAS[i].f.includes(n)?1:0);return o};
+ Object.assign(S,met(0));
+ let sale=true,yaw=0,yawV=0,W=0,H=0,vu=false,ang=0,prev=0;
+ const pose=()=>{
+  for(const n of noms){const e=EX[n];if(e)P[n].position.set(base[n].x+e[0]*S.ouv,base[n].y+e[1]*S.ouv,base[n].z+e[2]*S.ouv);
+   const f=S['f_'+n]*.72;for(const m of Object.values(P[n].userData.m)){m.color.lerpColors(m.userData.c,voile,f)}}
+  P.capot.position.y=S.cap*2.3;const op=Math.min(1,Math.max(0,1-(S.cap-.5)*2.6)),c=P.capot;c.visible=op>.01;
+  for(const m of [...Object.values(c.userData.m),...(c.userData.logos||[])]){m.opacity=op;const tr=op<.999||m.map;if(m.transparent!==!!tr){m.transparent=!!tr;m.needsUpdate=true}}
+  c.traverse(o=>{if(o.isMesh)o.castShadow=op>.5});
+  sol.position.y=-.75*S.ouv;
+  vent.rotation.x=ang;P.rotor.rotation.x=ang;exr.rotation.x=ang;
+  const as=W/H,d=S.d*Math.max(1,1.34/as),a=S.a+yaw,h=Math.cos(S.v)*d;
+  cam.position.set(S.x+Math.sin(a)*h,S.y+Math.sin(S.v)*d,S.z+Math.cos(a)*h);cam.lookAt(S.x,S.y,S.z);
+  key.target.position.set(S.x*.5,.6,0)};
+ const boucle=t=>{const dt=Math.min(.05,(t-prev)/1000);prev=t;if(!vu)return;
+  if(!glisse&&Math.abs(yaw)>.0005){yaw+=(0-yaw)*Math.min(1,dt*2.2);sale=true}
+  if(S.tour>.01&&!RM){ang+=dt*9*S.tour;sale=true}
+  if(sale){sale=false;pose();R.render(sc,cam)}};
+ const taille=()=>{const r=cv.parentElement.getBoundingClientRect();if(!r.width)return;W=r.width;H=r.height;R.setSize(W,H,false);cam.aspect=W/H;cam.updateProjectionMatrix();sale=true};
+ new ResizeObserver(taille).observe(cv.parentElement);taille();
+ new IntersectionObserver(e=>{vu=e[e.length-1].isIntersecting;sale=true}).observe(cv);
+ R.setAnimationLoop(boucle);
+ /* tourner le modèle à la main */
+ let glisse=false,px=0;cv.addEventListener('pointerdown',e=>{glisse=true;px=e.clientX;cv.setPointerCapture(e.pointerId)});
+ cv.addEventListener('pointermove',e=>{if(glisse){yaw-=(e.clientX-px)*.007;px=e.clientX;sale=true}});
+ for(const n of['pointerup','pointercancel'])cv.addEventListener(n,()=>{glisse=false;sale=true});
+ const maj=()=>{sale=true};
+ if(RM){sec.classList.add('fixe');taille();aller=i=>{texte(i);Object.assign(S,met(i));sale=true};aller(0)}
+ else{gsap.registerPlugin(ST);
+  const tl=gsap.timeline({paused:true,defaults:{ease:'power2.inOut'},onUpdate:maj});
+  for(let i=1;i<N;i++){const m=met(i),{cap,ouv,...r}=m;tl.to(S,{...r,duration:.62},i-.8);
+   tl.to(S,{cap,duration:.62},i-.8);tl.to(S,{ouv,duration:.7,ease:'power3.inOut'},i-.82)}
+  tl.to({},{duration:.01},FIN);
+  const st=ST.create({animation:tl,trigger:sec,start:'top top',end:'bottom bottom',scrub:.5,onUpdate:s=>texte(Math.min(FIN,Math.round(s.progress*FIN+.12)))});
+  aller=i=>scrollTo({top:st.start+(st.end-st.start)*i/FIN,behavior:'smooth'});
+  let rt;const refait=()=>{clearTimeout(rt);rt=setTimeout(()=>ST.refresh(),180)};new ResizeObserver(refait).observe($('main'));addEventListener('hashchange',refait)}
+ sec.dataset.pret='1';
+ if(location.search.includes('test3d'))window.__g={S,P,R,pose};
+}
 })();
-</script>
-<script type="module">
-/* Anatomie 3D : modules chargés seulement quand la section approche de l'écran */
-const root=document.getElementById('anatomie');
-new IntersectionObserver((es,io)=>{if(!es.some(e=>e.isIntersecting))return;io.disconnect();
- Promise.all([import('./js/anatomie/engine.js'),import('./js/anatomie/parts.fr.js')]).then(([e,d])=>e.mountAnatomy(root,{steps:d.STEPS,ui:d.UI,model:()=>import('./js/anatomie/model.js')})).catch(err=>console.error('anatomie',err))
-},{rootMargin:'700px'}).observe(root);
+/* photos ouvrables au clavier */
+$$('.gal img,.cat figure,.ac .bd img').forEach(e=>{e.tabIndex=0;e.setAttribute('role','button');e.addEventListener('keydown',k=>{if(k.key==='Enter'||k.key===' '){k.preventDefault();e.click()}})});
+/* lien vers la vue 3D depuis l'accueil */
+$$('[data-3d]').forEach(b=>b.onclick=e=>{e.preventDefault();location.hash='entreprise';setTimeout(()=>$('#vue3d').scrollIntoView({behavior:'auto'}),120)});
 </script>
 </body>
 </html>
